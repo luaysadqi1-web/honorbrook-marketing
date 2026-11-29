@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "generated": "2026-11-29T06:23:02",
+  "source": "weekly-generator",
+  "items": [
+    {
+      "id": "dd21ae51f9",
+      "platform": "gbp",
+      "pillar": "life-final-expense",
+      "text": "Looking at final expense coverage? Ask whether the benefit is level or graded. A level benefit generally pays the full amount from the start and usually involves a few health questions. A graded benefit often pays a limited amount if death from natural causes happens in the first two or three years, then the full amount after. Knowing which you have avoids surprises for your family. We explain the difference plainly. Call (571) 354-0146.",
+      "note": "",
+      "status": "pending",
+      "post_id": null,
+      "blocks": [],
+      "cta": "CALL",
+      "image": "../social-assets/infographics/level-vs-graded-benefit-aef746fb.png",
+      "image_url": "https://honorbrook-insurance.com/assets/infographics/level-vs-graded-benefit-aef746fb.png",
+      "image_alt": "Honorbrook Insurance graphic. Level or graded benefit?. Level: full amount from the start; Graded: limited in the first years; Ask which one before you apply."
+    }
+  ]
+}

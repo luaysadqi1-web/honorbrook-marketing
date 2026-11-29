@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "generated": "2026-11-29T06:23:02",
+  "source": "weekly-generator",
+  "items": [
+    {
+      "id": "d613572487",
+      "platform": "gbp",
+      "pillar": "ichra-employer",
+      "text": "Missed your group plan renewal, or never had one? An ICHRA, also called a CHOICE Arrangement, does not have to start Jan 1. It can begin on the first of a month, and employees newly offered one generally get a special enrollment period to choose an individual plan. You set a monthly allowance and they pick coverage that fits them. We help small employers set it up in our 11 licensed states. Call (571) 354-0146.",
+      "note": "",
+      "status": "pending",
+      "post_id": null,
+      "blocks": [],
+      "cta": "CALL",
+      "image": "../social-assets/infographics/ichra-start-any-month-b8cc5835.png",
+      "image_url": "https://honorbrook-insurance.com/assets/infographics/ichra-start-any-month-b8cc5835.png",
+      "image_alt": "Honorbrook Insurance graphic. An ICHRA can start any month. Not tied to a Jan 1 renewal; Employees get a window to pick a plan; You set the monthly allowance."
+    }
+  ]
+}

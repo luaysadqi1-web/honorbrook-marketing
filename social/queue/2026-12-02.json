@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-11-29T06:23:02",
+  "source": "weekly-generator",
+  "items": [
+    {
+      "id": "5e31f05151",
+      "platform": "gbp",
+      "pillar": "aca-under65",
+      "text": "Enrolling in a Marketplace plan for 2027? Your tax credit is based on your estimate of 2027 household income, not last year's. Count wages, self-employment income and your spouse's income, then update your application if it changes during the year so your credit stays accurate. On HealthCare.gov, enroll by Dec 15 for Jan 1 coverage. State-run exchanges, such as Virginia's, may set different dates. Call (571) 354-0146.",
+      "note": "",
+      "status": "pending",
+      "post_id": null,
+      "blocks": [],
+      "cta": "CALL",
+      "image": "../social-assets/infographics/aca-2027-income-estimate-61662421.png",
+      "image_url": "https://honorbrook-insurance.com/assets/infographics/aca-2027-income-estimate-61662421.png",
+      "image_alt": "Honorbrook Insurance graphic. Your tax credit uses 2027 income. Estimate this year's household income; Update it if your income changes; HealthCare.gov: Dec 15 for Jan 1; State exchanges may differ."
+    }
+  ]
+}
