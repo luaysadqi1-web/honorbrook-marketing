@@ -41,7 +41,7 @@ VIDEO = dict(
     scenes=[
         # 1. Hook: the title, word for word
         K.scene(K.hook('For new homeowners', ['That mortgage protection', 'letter after closing'], sub='What it is', icon='mail'),
-                [P('That mortgage protection letter after closing:'),
+                [P('That mortgage protection letter after closing:', 'That mortgage protection letter, after closing:'),
                  P('here is what it is, and what to check before you reply.')], pre=0.1, post=0.6),
         # 2. Why it arrives
         K.scene(K.fact_card('Why it arrives', 'Public records',

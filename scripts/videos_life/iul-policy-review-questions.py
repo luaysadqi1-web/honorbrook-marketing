@@ -92,7 +92,7 @@ VIDEO = dict(
         # Standard end card, with the closing line split in two so the highlighted web address never runs into "or" on 9:16.
         K.scene(K.end(), [P(K.END_QUESTION),
                           P('Schedule a time at honorbrook-insurance.com,',
-                            'Schedule a time at honorbrook insurance dot com,'),
+                            'Schedule a time at honorbrook dash insurance dot com,'),
                           P('or call (301) 615-8289.', 'or call three zero one, six one five, eight two eight nine.')],
                 sfx=lambda ph: [(ph[1][0] + 0.55, 'ding')], pre=0.1, post=1.6),
     ])

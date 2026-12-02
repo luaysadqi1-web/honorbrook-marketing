@@ -77,7 +77,7 @@ DISCLAIMER = ('Honorbrook Insurance is an independent insurance agency, not conn
 END_QUESTION = 'Want to talk it through?'
 END_PHR = [(END_QUESTION, END_QUESTION),
            ('Schedule a time at %s or call %s.' % (SITE, CALL),
-            'Schedule a time at honorbrook insurance dot com, or call three zero one, six one five, eight two eight nine.')]
+            'Schedule a time at honorbrook dash insurance dot com, or call three zero one, six one five, eight two eight nine.')]
 
 WARN = []                      # layout warnings collected while drawing (printed by check / sheet / still)
 STATE = {'caps': None}
@@ -614,7 +614,7 @@ def end(question=END_QUESTION):
 # ------------------------------------------------------------------ scene and video helpers
 def P(cap, say=None):
     """One narration phrase: (caption on screen, words to speak). Give `say` when the voice needs help: numbers as words,
-    'honorbrook insurance dot com', a comma where it should breathe. The caption must carry the same words."""
+    'honorbrook dash insurance dot com' (Dec 1 2026: say the dash, the address without it does not exist), a comma where it should breathe. The caption must carry the same words."""
     return (cap, say if say else cap)
 
 

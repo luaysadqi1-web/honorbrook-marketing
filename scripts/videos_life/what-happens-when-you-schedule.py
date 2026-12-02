@@ -41,7 +41,7 @@ VIDEO = dict(
         K.scene(K.checklist('How scheduling works', 'Four steps',
                             ["Open Luay's page", 'Create your profile', 'Add your details', 'Ask for your meeting'],
                             start=0, at=[0, 2, 3, 4]),
-                [P('Select Schedule an appointment.'),
+                [P('Select Schedule an appointment.', 'Select, Schedule an appointment.'),
                  P('Look for Luay Sadqi at the top.', 'Look for Loo-eye Sodkee at the top.'),
                  P('Create your profile with your email address and a password.'),
                  P('Add your doctors, prescriptions, pharmacy and current coverage.'),
@@ -78,7 +78,8 @@ VIDEO = dict(
                              'Creating a profile does not enroll you in anything',
                              'You do not need to choose a plan before you schedule'],
                             at=[0, 1, 2]),
-                [P('We read it before we talk, so the conversation starts from your information.'),
+                [P('We read it before we talk, so the conversation starts from your information.',
+                   'We reed it before we talk, so the conversation starts from your information.'),   # 'reed': present tense
                  P('Creating a profile does not enroll you in anything.'),
                  P('You do not need to choose a plan before you schedule.')]),
         K.end_scene(),

@@ -337,11 +337,11 @@ VIDEO = dict(
                       ['Select Schedule an appointment', 'Create your profile', 'Add your details', 'Ask for your meeting'],
                       start=1, note='We read everything before we talk.', note_at=5),
                 [P('Scheduling takes 4 steps.', 'Scheduling takes four steps.'),
-                 P('Select Schedule an appointment.'),
+                 P('Select Schedule an appointment.', 'Select, Schedule an appointment.'),
                  P('Create your profile.'),
                  P('Add your doctors, prescriptions and current coverage.'),
                  P('Then ask for your meeting.'),
-                 P('We read everything before we talk.')]),
+                 P('We read everything before we talk.', 'We reed everything before we talk.')]),   # 'reed': present tense
         # 8. How we work with you
         K.scene(K.checklist('Working together', 'How we work with you',
                             ['Office visits by appointment in Tysons, Virginia', 'Everywhere else, by phone or video',
