@@ -1,0 +1,173 @@
+{
+ "group": "annuity-funnel-dec3",
+ "note": "Dec 3, 2026 wording cleanup (annuity funnel task 5): no 'guaranteed' without the claims-paying caveat on /annuities and the 7 Northern Virginia city pages, no 'more attractive rates', booking popup and llms.txt without '90+ carriers' or 'free'. The annuity and life form questions, post rollover forms and calculator buttons are in scripts/onyx/annuity_funnel.py (they must run after the form passes). Florida pages untouched. Review round 2 (Dec 3): claims-paying caveat on every remaining guarantee on /annuities (body, FAQ, FAQ schema), outlive promise removed, 'free' removed from the /annuities body CTAs and the /annuities and /life-insurance twitter descriptions, twitter title matched to the page title.",
+ "pages": [
+  {
+   "page": "annuities.html",
+   "replacements": [
+    {
+     "old": "Annuities: Guaranteed Retirement Income | Honorbrook",
+     "new": "Annuities: Fixed and Indexed Retirement Income | Honorbrook",
+     "count": 2
+    },
+    {
+     "old": "Annuities — Guaranteed Retirement Income | Honorbrook Insurance",
+     "new": "Annuities: Fixed and Indexed Retirement Income | Honorbrook"
+    },
+    {
+     "old": "<h1>Annuities: guaranteed income, <em>protected</em> principal</h1>",
+     "new": "<h1>Annuities: fixed and indexed options for <em>retirement</em> income</h1>"
+    },
+    {
+     "old": "Fixed and indexed annuities that turn savings into income you cannot outlive. Compare rates across carriers with a licensed independent agent.",
+     "new": "Fixed and fixed indexed annuities for retirement income. Guarantees depend on the issuing insurer's claims-paying ability. Ask a licensed independent agent.",
+     "count": 2
+    },
+    {
+     "old": "Functionally similar to a CD, but tax-deferred and often with more attractive rates.",
+     "new": "Functionally similar to a CD, but tax-deferred; rates vary by insurer and term."
+    },
+    {
+     "old": "in exchange the carrier guarantees future income — either for a fixed number of years or for the rest of your life. It is one of the few financial tools that can promise you won't outlive your money.",
+     "new": "in exchange the carrier guarantees future income — either for a fixed number of years or for the rest of your life, subject to the issuing insurer's claims-paying ability. Some annuities can pay income for life; that guarantee depends on the issuing insurer's claims-paying ability."
+    },
+    {
+     "old": "in exchange the carrier guarantees future income — either for a fixed number of years or for the rest of your life. We focus",
+     "new": "in exchange the carrier guarantees future income — either for a fixed number of years or for the rest of your life, subject to the issuing insurer's claims-paying ability. We focus",
+     "count": 2
+    },
+    {
+     "old": "The right type depends on whether you want a guaranteed rate, some market-linked upside, or immediate income.",
+     "new": "The right type depends on whether you want a fixed rate, some market-linked upside, or immediate income."
+    },
+    {
+     "old": "the carrier guarantees a fixed interest rate for a set period, and at the end",
+     "new": "the carrier guarantees a fixed interest rate for a set period, subject to the issuing insurer's claims-paying ability, and at the end"
+    },
+    {
+     "old": "convert a lump sum into guaranteed monthly income that starts right away, for a fixed period or for the rest of your life.",
+     "new": "convert a lump sum into guaranteed monthly income that starts right away, for a fixed period or for the rest of your life, subject to the issuing insurer's claims-paying ability."
+    },
+    {
+     "old": "want a guaranteed rate of return or guaranteed lifetime income, and value",
+     "new": "want a guaranteed rate of return or guaranteed lifetime income, subject to the issuing insurer's claims-paying ability, and value"
+    },
+    {
+     "old": "Fixed and fixed-indexed annuities for predictable retirement income — free, no-pressure help.",
+     "new": "Fixed and fixed indexed annuities for retirement income. No cost to talk with a licensed agent."
+    },
+    {
+     "old": "A free conversation about your retirement goals",
+     "new": "A conversation about your retirement goals"
+    },
+    {
+     "old": ">Schedule a free consultation</a>",
+     "new": ">Schedule a consultation</a>"
+    },
+    {
+     "old": "Our help is free, and everything can be handled by phone",
+     "new": "There is no cost to talk with us, and everything can be handled by phone"
+    }
+   ]
+  },
+  {
+   "page": "life-insurance.html",
+   "replacements": [
+    {
+     "old": "Compare all five types of life insurance from many carriers — free, no-pressure help.",
+     "new": "Compare five types of life insurance from the carriers we represent. No cost to talk with a licensed agent."
+    }
+   ]
+  },
+  {
+   "page": "alexandria-medicare-insurance.html",
+   "replacements": [
+    {
+     "old": "</a> — guaranteed, predictable retirement income.</li>",
+     "new": "</a> — fixed and fixed indexed options for retirement income.</li>"
+    }
+   ]
+  },
+  {
+   "page": "fairfax-medicare-insurance.html",
+   "replacements": [
+    {
+     "old": "</a> — guaranteed, predictable retirement income.</li>",
+     "new": "</a> — fixed and fixed indexed options for retirement income.</li>"
+    }
+   ]
+  },
+  {
+   "page": "falls-church-medicare-insurance.html",
+   "replacements": [
+    {
+     "old": "</a> — guaranteed, predictable retirement income.</li>",
+     "new": "</a> — fixed and fixed indexed options for retirement income.</li>"
+    }
+   ]
+  },
+  {
+   "page": "herndon-medicare-insurance.html",
+   "replacements": [
+    {
+     "old": "</a> — guaranteed, predictable retirement income.</li>",
+     "new": "</a> — fixed and fixed indexed options for retirement income.</li>"
+    }
+   ]
+  },
+  {
+   "page": "oakton-medicare-insurance.html",
+   "replacements": [
+    {
+     "old": "</a> — guaranteed, predictable retirement income.</li>",
+     "new": "</a> — fixed and fixed indexed options for retirement income.</li>"
+    }
+   ]
+  },
+  {
+   "page": "tysons-medicare-insurance.html",
+   "replacements": [
+    {
+     "old": "</a> — guaranteed, predictable retirement income.</li>",
+     "new": "</a> — fixed and fixed indexed options for retirement income.</li>"
+    }
+   ]
+  },
+  {
+   "page": "vienna-medicare-insurance.html",
+   "replacements": [
+    {
+     "old": "</a> — guaranteed, predictable retirement income.</li>",
+     "new": "</a> — fixed and fixed indexed options for retirement income.</li>"
+    }
+   ]
+  },
+  {
+   "page": "long-term-care-insurance.html",
+   "replacements": [
+    {
+     "old": "<p>Guaranteed retirement income, some with built-in care benefits.</p>",
+     "new": "<p>Retirement income options, some with built-in care benefits.</p>"
+    }
+   ]
+  },
+  {
+   "page": "llms.txt",
+   "replacements": [
+    {
+     "old": "We represent 90+ carriers, so advice is not tied to one company. Our service is free to the client; carriers pay the commission.",
+     "new": "We compare plans from the carriers we represent, so advice is not tied to one company. There is no cost to talk with us; carriers pay the commission."
+    }
+   ]
+  },
+  {
+   "page": "assets/chat.js",
+   "replacements": [
+    {
+     "old": "<div class=\"hb-sub-kicker\">Free &middot; No obligation</div><h2 id=\"hbPopT\">Not sure which plan fits? Talk to a licensed agent.</h2><p>Book a free 15&ndash;30 minute review. We&rsquo;re independent, compare 90+ carriers and our help costs you nothing.</p><p class=\"hb-pop-cta\"><a class=\"btn-primary sans\" href=\"'+CAL+'\" target=\"_blank\" rel=\"noopener\">Book a free call</a>",
+     "new": "<div class=\"hb-sub-kicker\">No cost to talk &middot; No obligation</div><h2 id=\"hbPopT\">Not sure which plan fits? Talk to a licensed agent.</h2><p>Book a 15&ndash;30 minute review. We&rsquo;re independent and compare plans from the carriers we represent. There is no cost to talk with us.</p><p class=\"hb-pop-cta\"><a class=\"btn-primary sans\" href=\"'+CAL+'\" target=\"_blank\" rel=\"noopener\">Book a call</a>"
+    }
+   ]
+  }
+ ]
+}

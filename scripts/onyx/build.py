@@ -11,6 +11,7 @@ import os, re, shutil, subprocess, sys, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import css_scan, palette, theme_css, footprint, assets, home, phone, life, merge_pr3, claims, seo, newpages, lifeleads, videos
 import datetime, filecmp
+import annuity_funnel
 
 ROOT = assets.ROOT
 SITE = os.path.join(ROOT, 'site')
@@ -463,6 +464,7 @@ def main():
     lfun['convert'] = lifeleads.convert(OUT)   # main buttons to the on-page form, bottom bar Call | Text | form, post next steps (Nov 27, growth plan 1/3/19)
     lfun['enrollment banner'] = lifeleads.enrollment_banner(OUT)   # Medicare banner ends Dec 7 Eastern; life line on life and annuity pages (Nov 27, growth plan 2c)
     lfun['life growth'] = lifeleads.growth_life(OUT)   # state life titles and state facts, dateModified on 3 life pages (Nov 27, growth plan 4/5)
+    lfun['annuity funnel'] = annuity_funnel.apply(OUT)   # annuity and life form questions, rollover form in the 21 annuity posts, calculator agent button (Dec 3; scripts/onyx/annuity_funnel.py)
     lfun['tech'] = seo.tech(OUT)   # last pass: one schema entity, dead YouTube link out, fonts by <link>, hashed asset versions, robots/og hygiene, license block (Nov 27, growth plan 7/10/18/20)
     bad = claims.guard(OUT)
     if bad: sys.exit('OLD CLAIM WORDING AFTER LIFE PATCHES IN: ' + ', '.join(bad[:10]))

@@ -157,6 +157,14 @@
       <input id="qc-email" type="email" name="Email" autocomplete="email">
       <div><label for="qc-best">Best time to call</label>
         <select id="qc-best" name="Best time to call"><option>Anytime</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+      <div class="row2">
+        <div><label for="qx-asrc">Where is the money now?</label>
+        <select id="qx-asrc" name="Where the money is now"><option value="">Choose one</option><option>401(k)</option><option>403(b)</option><option>457(b)</option><option>TSP</option><option>IRA</option><option>CD or savings</option><option>Annuity (1035 exchange)</option><option>Other</option></select></div>
+        <div><label for="qx-awhen">When do you want to move it?</label>
+        <select id="qx-awhen" name="When to move it"><option value="">Choose one</option><option data-hot>Within 30 days</option><option data-hot>1 to 3 months</option><option>3 to 12 months</option><option>Just researching</option></select></div>
+      </div>
+      <div><label for="qx-aamt">About how much?</label>
+        <select id="qx-aamt" name="About how much"><option value="">Choose one</option><option>Under $25,000</option><option>$25,000 to $100,000</option><option data-hot>$100,000 to $250,000</option><option data-hot>$250,000 to $500,000</option><option data-hot>$500,000 or more</option></select></div>
       <label class="consent"><input type="checkbox" name="Consent" value="Yes" required>
         <span>By submitting, I authorize Honorbrook Insurance to contact me by phone or text (including automated means) about insurance. Consent isn't a condition of purchase; reply STOP to opt out. See our <a href="/privacy-policy" rel="noopener" target="_blank">Privacy Policy</a>.</span>
       </label>
@@ -248,9 +256,11 @@
   <a href="tel:+13016158289">Call</a><a class="tx" href="sms:+15713540146">Text</a><a class="qt" href="#quote">Get a quote</a>
 </div>
 
-<script src="/assets/chat.js?v=86414769" defer></script>
+<script src="/assets/chat.js?v=722b032e" defer></script>
 <script src="/assets/find.js?v=8792cef3" defer></script>
 
 <script src="/assets/hb-nav.js?v=c0650ce6" defer></script>
+<style>.calc-actions .calc-agent{flex:1 1 100%;text-align:center;box-sizing:border-box}.calc-actions a.calc-sec{text-decoration:none;display:inline-block}@media(max-width:560px){.calc-actions .calc-agent{padding-left:10px;padding-right:10px;font-size:16px}}.hb-calc-note{font-size:14px;line-height:1.45;color:#a7adb7;margin:14px 0 0}.hb-calc-drop{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}</style>
+<script src="/assets/hb-calc-agent.js?v=aea3ee64" defer></script>
 </body>
 </html>

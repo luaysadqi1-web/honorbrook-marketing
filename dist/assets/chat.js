@@ -317,7 +317,7 @@
   }
   function consultPopup(){
     if(!due('hb_pop_consult')) return;
-    show('<div class="hb-sub-kicker">Free &middot; No obligation</div><h2 id="hbPopT">Not sure which plan fits? Talk to a licensed agent.</h2><p>Book a free 15&ndash;30 minute review. We&rsquo;re independent, compare 90+ carriers and our help costs you nothing.</p><p class="hb-pop-cta"><a class="btn-primary sans" href="'+CAL+'" target="_blank" rel="noopener">Book a free call</a> <a class="hb-pop-call sans" href="tel:+13016158289">or call (301) 615-8289</a></p><p class="hb-pop-fine">We do not offer every plan available in your area. For all Medicare options, visit Medicare.gov or call 1-800-MEDICARE.</p>','hb_pop_consult',7);
+    show('<div class="hb-sub-kicker">No cost to talk &middot; No obligation</div><h2 id="hbPopT">Not sure which plan fits? Talk to a licensed agent.</h2><p>Book a 15&ndash;30 minute review. We&rsquo;re independent and compare plans from the carriers we represent. There is no cost to talk with us.</p><p class="hb-pop-cta"><a class="btn-primary sans" href="'+CAL+'" target="_blank" rel="noopener">Book a call</a> <a class="hb-pop-call sans" href="tel:+13016158289">or call (301) 615-8289</a></p><p class="hb-pop-fine">We do not offer every plan available in your area. For all Medicare options, visit Medicare.gov or call 1-800-MEDICARE.</p>','hb_pop_consult',7);
   }
   function arm(){
     if(skip||!desktop) return;
