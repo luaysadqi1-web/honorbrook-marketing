@@ -1,0 +1,281 @@
+{
+  "_meta": {
+    "states": [
+      "GA",
+      "AL",
+      "LA",
+      "TX",
+      "FL",
+      "TN"
+    ],
+    "checked": "2026-12-03",
+    "status": "complete for what could be verified; gaps listed in _gaps",
+    "note": "Guaranty associations intentionally not covered. Premium tax on annuity considerations not verified for any state, so omitted.",
+    "_gaps": {
+      "GA": "free-look statute citation (OCI page used instead); premium tax",
+      "AL": "consumer guide and complaint page not opened; premium tax",
+      "LA": "LDI site returns 403 to automated fetch: Regulation 89 best-interest text, effective date, training page and complaint page could not be opened today",
+      "TX": "state income tax (Comptroller page and Constitution art. 8 sec. 24-a not readable by fetch); premium tax",
+      "FL": "premium tax",
+      "TN": "annuity free-look statute not found on a primary source; premium tax"
+    }
+  },
+  "GA": {
+    "best_interest_rule": {
+      "value": "Georgia's annuity suitability rule (Suitability in Annuity Transactions) includes the best interest duty; amendments take effect July 1, 2023 or six months after adoption, whichever is later.",
+      "citation": "Ga. Comp. R. & Regs. 120-2-94 (Rule 120-2-94-.06 duties; 120-2-94-.10 effective date)",
+      "url": "https://rules.sos.ga.gov/GAC/120-2-94",
+      "evidence": "or on July 1, 2023, whichever is later.",
+      "verified": true
+    },
+    "agent_training": {
+      "value": "Producers selling annuities must complete a one-time 4-credit annuity training course approved by the department.",
+      "citation": "Ga. Comp. R. & Regs. 120-2-94-.07",
+      "url": "https://rules.sos.ga.gov/GAC/120-2-94",
+      "evidence": "shall complete a one-time four (4) credit training course",
+      "verified": true
+    },
+    "state_income_tax": {
+      "value": "Georgia's retirement income exclusion applies to taxpayers 62 or older (or permanently and totally disabled); income from pensions and annuities counts as retirement income. Dollar limits are on the current Form IT-511 worksheet (not stated on the page).",
+      "citation": "Georgia Department of Revenue, Retirement Income Exclusion",
+      "url": "https://dor.georgia.gov/retirement-income-exclusion",
+      "evidence": "Income from pensions and annuities",
+      "verified": true
+    },
+    "free_look": {
+      "value": "At least 10 days after actual delivery of an annuity policy to review it, with full refund if returned.",
+      "citation": "Georgia Office of the Commissioner of Insurance and Safety Fire, Annuity Tips",
+      "url": "https://oci.georgia.gov/insurance-resources/annuity/annuity-tips",
+      "evidence": "at least 10 days after actual delivery of an annuity policy to review it",
+      "verified": true
+    },
+    "consumer_guide": {
+      "value": "Georgia OCI 'Annuity Tips' consumer page; it tells consumers who feel misled to contact the department.",
+      "citation": "Georgia OCI",
+      "url": "https://oci.georgia.gov/insurance-resources/annuity/annuity-tips",
+      "evidence": "contact the Georgia Department Insurance",
+      "verified": true
+    },
+    "replacement_note": {
+      "value": "OCI warns that a replacement annuity starts a new set of surrender charges.",
+      "citation": "Georgia OCI, Annuity Tips",
+      "url": "https://oci.georgia.gov/insurance-resources/annuity/annuity-tips",
+      "evidence": "the new policy will start a new set of surrender charges",
+      "verified": true
+    }
+  },
+  "TX": {
+    "free_look": {
+      "value": "20-day free look on annuities sold in Texas; 30 days for replacement annuities.",
+      "citation": "Texas Department of Insurance, Annuities guide (cb078)",
+      "url": "https://tdi.texas.gov/pubs/consumer/cb078.html",
+      "evidence": "Annuities sold in Texas must have a 20-day free-look period.",
+      "verified": true
+    },
+    "free_look_replacement": {
+      "value": "30 days for replacement annuities.",
+      "citation": "Texas Department of Insurance, Annuities guide (cb078)",
+      "url": "https://tdi.texas.gov/pubs/consumer/cb078.html",
+      "evidence": "Replacement annuities have a 30-day free-look period.",
+      "verified": true
+    },
+    "best_interest_rule": {
+      "value": "HB 1777 (87th Legislature, 2021) amended Insurance Code ch. 1115 for annuity best-interest standards; new 4-credit best-interest training required for annuities sold on or after January 1, 2022.",
+      "citation": "TDI Commissioner's Bulletin B-0021-21 (July 29, 2021); Tex. Ins. Code 1115.056",
+      "url": "https://www.tdi.texas.gov/bulletins/2021/B-0021-21.html",
+      "evidence": "Amended Insurance Code Section 1115.056 requires a new four-credit annuity training course",
+      "verified": true
+    },
+    "agent_training": {
+      "value": "Resident agents must complete an 'Annuity Best Interest 4' course, then 8 hours of annuity-specific CE each license term.",
+      "citation": "TDI, Annuity products (agent page)",
+      "url": "https://www.tdi.texas.gov/agent/annuity-products.html",
+      "evidence": "eight hours of annuity-specific CE each term after certification.",
+      "verified": true
+    },
+    "consumer_guide": {
+      "value": "TDI 'Annuities guide'; complaints at TDI 'Get help with an insurance complaint'.",
+      "citation": "Texas Department of Insurance",
+      "url": "https://tdi.texas.gov/pubs/consumer/cb078.html",
+      "evidence": "Annuities guide",
+      "verified": true
+    },
+    "complaint_page": {
+      "value": "TDI 'Get help with a life insurance or annuity complaint'.",
+      "citation": "Texas Department of Insurance",
+      "url": "https://www.tdi.texas.gov/consumer/annuity-life-insurance-complaint.html",
+      "evidence": "We can help with complaints against the insurance companies, agents, and adjusters we regulate.",
+      "verified": true
+    },
+    "senior_protection": {
+      "value": "Texas law bars agents from recommending an annuity replacement just to earn commissions (per TDI guide).",
+      "citation": "TDI Annuities guide",
+      "url": "https://tdi.texas.gov/pubs/consumer/cb078.html",
+      "evidence": "It's against the law for agents to recommend that you replace your annuity",
+      "verified": true
+    },
+    "state_income_tax": {
+      "value": "Texas Constitution Art. 8, Sec. 24-a (added Nov. 5, 2019): the legislature may not impose a tax on the net incomes of individuals.",
+      "citation": "Texas Constitution, Article 8, Section 24-a",
+      "url": "https://tcss.legis.texas.gov/resources/CN/htm/CN.8.htm",
+      "evidence": "The legislature may not impose a tax on the net incomes of individuals",
+      "verified": true,
+      "checked": "2026-12-03"
+    }
+  },
+  "AL": {
+    "free_look": {
+      "value": "Conditional: if the Buyer's Guide and disclosure document are not given at or before application, the buyer gets a free look of at least 15 days. Runs concurrently with any other state free look.",
+      "citation": "Ala. Admin. Code r. 482-1-129-.05(1)(b)4",
+      "url": "https://admincode.legislature.state.al.us/api/rule/482-1-129-.05",
+      "evidence": "a free look period of no less than fifteen (15) days shall be provided",
+      "verified": true
+    },
+    "best_interest_rule": {
+      "value": "Alabama adopted the best-interest standard in Chapter 482-1-137, Suitability Protection in Annuity Transactions, effective January 1, 2022. Rule states it creates no fiduciary duty.",
+      "citation": "Ala. Admin. Code r. 482-1-137-.06(1)",
+      "url": "https://admincode.legislature.state.al.us/api/rule/482-1-137-.06",
+      "evidence": "shall act in the best interest of the consumer under the circumstances known",
+      "verified": true
+    },
+    "agent_training": {
+      "value": "Producers selling annuities must complete a one-time 4-credit department-approved annuity training course; pre-2022 completers needed a new 4-credit or 1-credit update within six months of Jan 1, 2022.",
+      "citation": "Ala. Admin. Code r. 482-1-137-.06.1(2)",
+      "url": "https://admincode.legislature.state.al.us/api/rule/482-1-137-.06.1",
+      "evidence": "shall complete a one-time four (4) credit training course",
+      "verified": true
+    },
+    "state_income_tax": {
+      "value": "Tax year 2025: taxpayers 65 or older with taxable retirement income may exclude up to $6,000 each (not above retirement income taxable to Alabama). Schedule RS does not say whether every annuity type qualifies.",
+      "citation": "Alabama Department of Revenue, 2025 Schedule RS",
+      "url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/25schrsblk.pdf",
+      "evidence": "each taxpayer is eligible up to $6,000 not to exceed the Retirement Income",
+      "verified": true
+    }
+  },
+  "LA": {
+    "free_look": {
+      "value": "Annuity contracts must state that 10 days are allowed from actual receipt to examine the contract; it may be surrendered for refund in that period.",
+      "citation": "La. R.S. 22:951(A)(8)(a)",
+      "url": "https://www.legis.la.gov/Legis/Law.aspx?d=507805",
+      "evidence": "ten days are allowed",
+      "verified": true
+    },
+    "rulemaking_authority": {
+      "value": "Act 73 of 2023 enacted R.S. 22:919 directing the commissioner to adopt rules on producer standards for annuity sales (implemented as Regulation 89; LDI text not openable today).",
+      "citation": "La. R.S. 22:919",
+      "url": "https://legis.la.gov/legis/Law.aspx?d=1337002",
+      "evidence": "standards which insurance producers shall follow in the sale of annuity products",
+      "verified": true
+    },
+    "state_income_tax": {
+      "value": "For tax periods beginning on or after January 1, 2025, up to $12,000 of annual retirement income (pension and annuity income) is exempt for each individual 65 or older.",
+      "citation": "La. R.S. 47:44.1; Louisiana Department of Revenue FAQ",
+      "url": "https://www.legis.la.gov/Legis/LawPrint.aspx?d=102133",
+      "evidence": "Twelve thousand dollars of annual retirement income",
+      "verified": true
+    },
+    "state_income_tax_ldr": {
+      "value": "LDR confirms the increase to $12,000 for persons 65+ beginning 2025.",
+      "citation": "Louisiana Department of Revenue, 'Did the annual retirement exemption change?'",
+      "url": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/income-tax-reform/did-the-annual-retirement-exemption-change/",
+      "evidence": "the annual retirement exemption for persons 65+ is increased to $12,000",
+      "verified": true
+    },
+    "consumer_guide": {
+      "value": "LDI 'Consumer's Guide to Fixed Deferred Annuities' (Rev. 11/2025), includes an appendix on equity-indexed annuities.",
+      "citation": "Louisiana Department of Insurance",
+      "url": "https://ldi.la.gov/docs/default-source/documents/publicaffairs/consumerpublications/fixed-deferred-annuities-guide.pdf",
+      "evidence": "Consumer's Guide to Fixed Deferred Annuities",
+      "verified": true
+    }
+  },
+  "FL": {
+    "free_look": {
+      "value": "Fixed and variable annuities must provide an unconditional refund for at least 21 days.",
+      "citation": "Fla. Stat. 626.99(4)(b)",
+      "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/Sections/0626.99.html",
+      "evidence": "the policy must provide an unconditional refund for at least 21 days",
+      "verified": true
+    },
+    "best_interest_rule": {
+      "value": "Agents recommending an annuity must act in the consumer's best interest; the section states it creates no fiduciary obligation. Last amended by ch. 2023-130.",
+      "citation": "Fla. Stat. 627.4554(5)(a), Suitability in annuity transactions",
+      "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.4554.html",
+      "evidence": "shall act in the best interest of the consumer",
+      "verified": true
+    },
+    "agent_training": {
+      "value": "Agents selling annuities must complete a one-time 4-hour annuity training course; existing life agents had deadlines of Jan 1 and July 1, 2024.",
+      "citation": "Fla. Stat. 627.4554(6)(b)",
+      "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.4554.html",
+      "evidence": "one-time, 4-hour training course",
+      "verified": true
+    },
+    "senior_protection": {
+      "value": "Annuities issued to consumers 65 or older may not carry surrender or deferred sales charges above 10 percent of the amount withdrawn, and none after the 10th policy year (accredited investors excepted).",
+      "citation": "Fla. Stat. 627.4554(9)",
+      "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.4554.html",
+      "evidence": "exceeding 10 percent of the amount withdrawn",
+      "verified": true
+    },
+    "state_income_tax": {
+      "value": "Florida does not impose a personal income tax.",
+      "citation": "Florida Department of Revenue FAQ 1466",
+      "url": "https://floridarevenue.com/faq/Pages/FAQDetails.aspx?FAQID=1466",
+      "evidence": "Florida does not impose a personal income tax, so there are no filing requirements.",
+      "verified": true
+    },
+    "consumer_guide": {
+      "value": "Florida DFS 'Annuity Overview' consumer page; also states a 21-day free look for fixed, variable and indexed annuities.",
+      "citation": "Florida Department of Financial Services",
+      "url": "https://www.myfloridacfo.com/division/consumers/understandingcoverage/annuityoverview",
+      "evidence": "for at least 21 days from the date of policy delivery",
+      "verified": true
+    },
+    "complaint_page": {
+      "value": "Florida DFS 'Get Insurance Help' - submit concerns, including annuities, through the Consumer Assistance Portal.",
+      "citation": "Florida Department of Financial Services",
+      "url": "https://www.myfloridacfo.com/division/consumers/needourhelp",
+      "evidence": "Submit a concern related to insurance products, including bonds, warranties and annuities, online",
+      "verified": true
+    }
+  },
+  "TN": {
+    "best_interest_rule": {
+      "value": "Updated Rule Chapter 0780-01-86 (Suitability in Annuity Transactions) requires producers to act in the consumer's best interest; effective January 1, 2024.",
+      "citation": "TDCI Bulletin 23-02 (April 6, 2023); Tenn. Comp. R. & Regs. 0780-01-86",
+      "url": "https://www.tn.gov/content/dam/tn/commerce/documents/insurance/bulletins/SuitabilityinAnnuityTransactionsBulletin04142023.pdf",
+      "evidence": "will go into effect on January 1, 2024",
+      "verified": true
+    },
+    "agent_training": {
+      "value": "Producers must complete an approved four-credit annuities training course under Rule 0780-01-86-.07(2).",
+      "citation": "TDCI Bulletin 23-02",
+      "url": "https://www.tn.gov/content/dam/tn/commerce/documents/insurance/bulletins/SuitabilityinAnnuityTransactionsBulletin04142023.pdf",
+      "evidence": "an approved four (4) credit annuities training course as required by the rules",
+      "verified": true
+    },
+    "state_income_tax": {
+      "value": "Tennessee's Hall income tax (on interest and dividends) was repealed for tax periods beginning January 1, 2021. The page does not itself state Tennessee has no other individual income tax.",
+      "citation": "Tennessee Department of Revenue, Hall Income Tax",
+      "url": "https://www.tn.gov/revenue/taxes/hall-income-tax.html",
+      "evidence": "repealed for tax periods that begin on January 1, 2021",
+      "verified": true
+    },
+    "consumer_guide": {
+      "value": "TDCI 'Life Insurance and Annuities Information' consumer page.",
+      "citation": "Tennessee Department of Commerce and Insurance",
+      "url": "https://www.tn.gov/commerce/insurance/consumer-resources/life-insurance-info.html",
+      "evidence": "Life Insurance and Annuities Information",
+      "verified": true
+    },
+    "complaint_page": {
+      "value": "TDCI 'File an Insurance Complaint'.",
+      "citation": "Tennessee Department of Commerce and Insurance",
+      "url": "https://www.tn.gov/commerce/insurance/consumer-resources/file-a-complaint.html",
+      "evidence": "Tennessee Insurance: File an Insurance Complaint",
+      "verified": true
+    }
+  }
+}

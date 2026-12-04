@@ -1,0 +1,71 @@
+{
+  "heading": "Honorbrook Insurance at a glance",
+  "rows": [
+    [
+      "Legal name",
+      "Luay's Lifeline Inc., doing business as Honorbrook Insurance",
+      "site footer/about (owner)"
+    ],
+    [
+      "Type",
+      "Independent insurance agency (not an insurance company and not a government program)",
+      "owner"
+    ],
+    [
+      "Office",
+      "8609 Westwood Center Dr, Suite 110, Tysons, VA 22182 (in-person meetings in Northern Virginia only)",
+      "Google Business Profile, owner"
+    ],
+    [
+      "Licensed in",
+      "16 states and DC: Virginia, Maryland, West Virginia, Georgia, North Carolina, South Carolina, Texas, Louisiana, Alabama, Michigan, Indiana, Delaware, District of Columbia, Kentucky, Pennsylvania, Tennessee, Florida",
+      "owner Dec 3 2026; verify on NAIC SBS lookup"
+    ],
+    [
+      "Licensed agent",
+      "Luay Sadqi, NPN 21370662",
+      "PlanEnroll bio, site"
+    ],
+    [
+      "Agency NPN",
+      "22269925",
+      "owner Nov 27 2026"
+    ],
+    [
+      "Lines",
+      "Medicare, under-65 health, life insurance, fixed and fixed indexed annuities (incl. MYGA and income annuities), supplemental health",
+      "site product pages; PlanEnroll product list"
+    ],
+    [
+      "How help works",
+      "Phone and video in every licensed state; in person in Northern Virginia",
+      "owner rule"
+    ],
+    [
+      "Languages",
+      "English, Arabic, French, Spanish",
+      "owner; PlanEnroll bio"
+    ],
+    [
+      "Hours",
+      "Mon-Fri 8am-8pm ET, Sat-Sun 9am-2:30pm ET",
+      "GBP, PlanEnroll"
+    ],
+    [
+      "Contact",
+      "Call (301) 615-8289; text (571) 354-0146; info@honorbrook-insurance.com",
+      "owner Nov 20 2026"
+    ],
+    [
+      "Cost to you",
+      "No fee to talk with us; insurers pay the agency a commission",
+      "site"
+    ],
+    [
+      "Check a license",
+      "NAIC State Based Systems lookup https://sbs.naic.org/solar-external-lookup/ ; Florida: https://licenseesearch.fldfs.com/",
+      "NAIC, Florida DFS"
+    ]
+  ],
+  "html_note": "Render as a <dl> or 2-column <table> on /about with id='facts'; keep text identical to the schema description so assistants see one consistent story."
+}

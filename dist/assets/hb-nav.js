@@ -50,15 +50,15 @@ document.addEventListener('click', function (e) {
   var cta = document.createElement('div');
   cta.className = 'hb-menu-cta';
   cta.innerHTML =
-    '<a class="hb-mc-book" href="https://www.planenroll.com/?purl=Luay-Sadqi" target="_blank" rel="noopener">Schedule an appointment</a>' +
+    '<a class="hb-mc-book" href="https://www.planenroll.com/schedule-appointment?purl=Luay-Sadqi#preferMeet" target="_blank" rel="noopener">Schedule an appointment</a>' +
     '<a class="hb-mc-call" href="tel:+13016158289">Call</a>' +
-    '<a class="hb-mc-how" href="/schedule-an-appointment">How scheduling works</a>';
+    '<a class="hb-mc-how" href="/schedule-an-appointment">How to book or shop</a>';
   nav.appendChild(cta);
 
   /* one-line description under each top-level item (shown in the phone menu only) */
   var SUBS = { About: 'Who we are', Health: 'ACA, ICHRA, group and self-employed', Medicare: 'Advantage, Medigap and Part D',
                Life: 'Term, whole life and final expense', Retirement: 'Annuities and rollovers', Blog: 'Guides in plain English',
-               Contact: 'Call or send a message' };
+               'How to book': 'Book, shop or get a call back', Contact: 'Call or send a message' };
   var kids = nav.children;
   for (var k = 0; k < kids.length; k++) {
     var top = kids[k].tagName === 'A' ? kids[k] : (kids[k].classList.contains('has-dd') ? kids[k].firstElementChild : null);

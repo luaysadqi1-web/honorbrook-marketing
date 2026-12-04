@@ -1,0 +1,292 @@
+{
+ "Michigan": {
+  "free_look": {
+   "value": "At least 10 days after the policyholder receives the annuity contract; prompt refund of premium incl. fees (variable annuities: premium difference plus separate-account value).",
+   "citation": "MCL 500.4073 (Insurance Code of 1956, Sec. 4073; am. 2014 PA 143, eff. Mar. 31, 2015)",
+   "url": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-500-4073.pdf",
+   "evidence": "during a period of not less than 10 days after the date the policyholder receives",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "best_interest": {
+   "value": "Best-interest standard for annuity recommendations (NAIC 2020 model enhancements) enacted by Public Act 266 of 2020 (Dec 29, 2020); training rules effective June 29, 2021.",
+   "citation": "MCL 500.4155(1); Public Act 266 of 2020",
+   "url": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-500-4155.pdf",
+   "evidence": "shall act in the best interest of the consumer under the circumstances known",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "agent_training": {
+   "value": "Producers licensed on or after June 29, 2021: one-time 4-credit DIFS-approved annuity course before selling; earlier producers: new 4-credit or 1-credit course (deadline Dec 29, 2021). Insurers must verify completion.",
+   "citation": "MCL 500.4160 as amended by PA 266 of 2020; DIFS 'Annuity Suitability (Annuities - Best Interest), training requirements'",
+   "url": "https://www.michigan.gov/documents/difs/Annuities_723992_7.pdf",
+   "evidence": "must complete a 1-time 4-credit training course approved by the Director",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "replacement_review": {
+   "value": "For an exchange or replacement, the producer must weigh surrender charges, a new surrender period, lost benefits, added fees, and any exchange/replacement in the preceding 60 months.",
+   "citation": "MCL 500.4155(1)(c)",
+   "url": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-500-4155.pdf",
+   "evidence": "an exchange or replacement within the preceding 60 months",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "producer_disclosure": {
+   "value": "Before recommending or selling, the producer must give the consumer DIFS form FIS 2367 (Insurance Agent (Producer) Disclosure for Annuities), signed by the customer.",
+   "citation": "MCL 500.4155(1)(d); DIFS training notice",
+   "url": "https://www.michigan.gov/documents/difs/Annuities_723992_7.pdf",
+   "evidence": "Disclosure for Annuities Form, is to be completed by the producer",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "state_tax_retirement": {
+   "value": "Retirement/pension subtraction (Public Act 4 of 2023) phases in: tax year 2025 up to 75% for those born Jan 1, 1946 - Dec 31, 1966; tax year 2026 and beyond up to 100% (no birth-year limit). Taxpayers may instead use tier or other methods. Statutory basis MCL 206.30(9)-(11).",
+   "citation": "Michigan Treasury, Retirement and Pension Benefits; MCL 206.30",
+   "url": "https://www.michigan.gov/taxes/iit/tax-guidance/tax-situations/retirement-and-pension-benefits",
+   "evidence": "2026 (and beyond) N/A up to 100%",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "complaint_page": {
+   "value": "DIFS: 'Filing a Complaint with DIFS' (online at Michigan.gov/DIFScomplaints).",
+   "citation": "Michigan Department of Insurance and Financial Services",
+   "url": "https://www.michigan.gov/DIFScomplaints",
+   "evidence": "How to File a Complaint with DIFS",
+   "verified": true,
+   "checked": "2026-12-03"
+  }
+ },
+ "Indiana": {
+  "free_look": {
+   "value": "10-day free look; annuity can be returned to the company or the agent who sold it; provision must be on the front cover.",
+   "citation": "IC 27-1-12.6-5 (as summarized in IDOI Life and Annuity Review Standards)",
+   "url": "https://www.in.gov/idoi/compliance-rates-and-forms/life/life-and-annuity-review-standards/",
+   "evidence": "IC 27-1-12.6-5 10-day free look period.",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "best_interest": {
+   "value": "Rule LSA #23-518 amended 760 IAC 1-72 to align with the updated NAIC Suitability in Annuity Transactions Model (best interest standard); effective July 1, 2024.",
+   "citation": "760 IAC 1-72 as amended by LSA #23-518; IDOI notification May 23, 2024",
+   "url": "https://in.gov/idoi/files/Indiana-Annuity-Best-Interest-Notification.pdf",
+   "evidence": "The new requirements become effective July 1, 2024.",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "agent_training": {
+   "value": "Producers licensed on/after July 1, 2024: one-time 4-hour course with best interest standard before selling. Producers licensed earlier who took the prior 4-hour course: one-time 1-hour best interest course by Jan 2, 2025. Course counts toward resident CE.",
+   "citation": "IDOI Annuity Best Interest Training FAQs; 760 IAC 1-72",
+   "url": "https://www.in.gov/idoi/files/Indiana-BEST-INTEREST-FAQs.docx",
+   "evidence": "must complete a one-time four-hour course that includes the best interest standard",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "state_tax_retirement": {
+   "value": "IN DOR senior guidance (Feb 8, 2024; 2023 tax year filing season) lists deductions seniors may claim: Civil Service Annuity, Disability Retirement, Military Retirement Income/Survivor's Benefits, Social Security and Railroad Retirement benefits, Indiana partnership LTC premiums; plus the Unified tax credit for the elderly. No general private-annuity exclusion is listed.",
+   "citation": "Indiana Department of Revenue, 'Tax information for seniors and snowbirds' (Feb 8, 2024); Income Tax Information Bulletin #26",
+   "url": "https://secure.in.gov/dor/files/nn-tax-info-seniors.pdf",
+   "evidence": "Civil Service Annuity deduction",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "complaint_page": {
+   "value": "IDOI Consumer Services: 'File an Insurance Company Complaint' (Online Consumer Complaint Portal preferred; complaints must be in writing).",
+   "citation": "Indiana Department of Insurance, Consumer Services Division",
+   "url": "https://www.in.gov/idoi/consumer-services/file-an-insurance-company-complaint/",
+   "evidence": "Consumer complaints against insurance companies must be received in writing.",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "senior_protection": {
+   "value": "Annuity contracts must include a 20-year table of cash surrender values where applicable (not for variable, immediate, or flexible premium deferred annuities), and a statement that nonforfeiture values are not less than required by law.",
+   "citation": "IC 27-1-12.6-3; IC 27-1-12.5-2(a)(4) (IDOI Life and Annuity Review Standards)",
+   "url": "https://www.in.gov/idoi/compliance-rates-and-forms/life/life-and-annuity-review-standards/",
+   "evidence": "Table of cash surrender values, if any, for 20 years",
+   "verified": true,
+   "checked": "2026-12-03"
+  }
+ },
+ "Kentucky": {
+  "free_look": {
+   "value": "If the Annuity Buyer's Guide and disclosure document are not given at or before application, the applicant gets a free look of at least 15 days to return the contract without penalty (runs concurrently with any other free look).",
+   "citation": "806 KAR 12:150 Section 3(1)(c) (Annuity disclosures; eff. 5-4-2021)",
+   "url": "https://apps.legislature.ky.gov/law/kar/titles/806/012/150/",
+   "evidence": "a free look period of no less than fifteen (15) days",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "replacement_free_look": {
+   "value": "In a replacement of a life policy or annuity, the owner may return the new contract within 30 days of delivery for an unconditional full refund (variable/market-adjusted: cash surrender value plus fees and charges).",
+   "citation": "KRS 304.12-030(2)(b)",
+   "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17013",
+   "evidence": "right to return the policy or contract within thirty (30) days of the delivery",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "best_interest": {
+   "value": "Best interest standard for annuity recommendations (care, disclosure, conflict of interest, documentation obligations), effective Jan 4, 2022; not enforced before Jan 1, 2022.",
+   "citation": "806 KAR 12:120 Section 3(1), Section 7 (Suitability in annuity transactions; eff. 1-4-2022)",
+   "url": "https://apps.legislature.ky.gov/law/kar/titles/806/012/120/",
+   "evidence": "shall act in the best interest of the consumer under the circumstances known",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "agent_training": {
+   "value": "An agent may not sell, solicit, or negotiate an annuity without adequate product knowledge and training completed under 806 KAR 9:025; insurers must give product-specific training.",
+   "citation": "806 KAR 12:120 Section 4(1)",
+   "url": "https://apps.legislature.ky.gov/law/kar/titles/806/012/120/",
+   "evidence": "completed training in accordance with 806 KAR 9:025",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "state_tax_retirement": {
+   "value": "Pension income exclusion of up to $31,110 for all pension and retirement income reported as taxable in federal AGI (entered on Schedule M); certain federal/state/local retirees with pre-1998 service may exclude more via Schedule P. Page references tax year 2025 filing.",
+   "citation": "Kentucky Department of Revenue, Individual Income Tax; KRS 141.019",
+   "url": "https://revenue.ky.gov/Individual/Individual-Income-Tax/",
+   "evidence": "Kentucky allows a pension income exclusion of up to $31,110",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "consumer_guide": {
+   "value": "KDOI consumer alert 'Annuities and Senior Citizens' (June 2022).",
+   "citation": "Kentucky Department of Insurance",
+   "url": "https://insurance.ky.gov/PPC/Documents/KDOI%20Annuities&Seniors060822mn.pdf",
+   "evidence": "Senior Citizens Should Be Aware of Deceptive Sales Practices When Purchasing Annuities",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "complaint_page": {
+   "value": "KDOI 'File a Complaint' - Division of Consumer Protection investigates consumer complaints (life, health, etc.).",
+   "citation": "Kentucky Department of Insurance",
+   "url": "https://insurance.ky.gov/ppc/forms/complaints_home.aspx",
+   "evidence": "The Division of Consumer Protection investigates these complaints",
+   "verified": true,
+   "checked": "2026-12-03"
+  }
+ },
+ "Pennsylvania": {
+  "replacement_free_look": {
+   "value": "When an annuity or life policy replaces an existing one, the replacing insurer must give notice of a right to an unconditional refund of all premiums within 20 days of delivery. (Standard non-replacement free-look day count not verified from a primary source; omitted.)",
+   "citation": "31 Pa. Code \u00a7 81.6(d) (Replacement of Life Insurance and Annuities)",
+   "url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/031/chapter81/s81.6.html",
+   "evidence": "may be exercised within a period of 20 days commencing from the date of delivery",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "best_interest": {
+   "value": "Act 99 of 2021 (SB 772, signed Dec 22, 2021) amended PA's Suitability of Annuity Transaction law to require producers to act in the client's best interest; effective June 20, 2022.",
+   "citation": "Act 99 of 2021; PID 'Annuities Best Interest Standard' page",
+   "url": "https://www.pa.gov/agencies/insurance/laws-regulations-notices/act-99-2001-pa-annuity-best-interest-standard.html",
+   "evidence": "This law, known as Act 99 of 2021 (Act 99), will go into effect on June 20, 2022.",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "agent_training": {
+   "value": "New annuity producers: Department-approved 4-credit Best Interest course (by end of next complete license period on/after June 20, 2022). Producers trained under prior law: new 4-credit course or one-time 1-credit course by Dec 20, 2022.",
+   "citation": "Act 99 of 2021, Section 403.1-B(A); PID Best Interest page",
+   "url": "https://www.pa.gov/agencies/insurance/laws-regulations-notices/act-99-2001-pa-annuity-best-interest-standard.html",
+   "evidence": "A one-time one (1) credit training course that covers the new annuity requirements",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "state_tax_retirement": {
+   "value": "Income from annuities bought outside an employer-sponsored program is taxable for PA personal income tax as interest income (Act 40 of 2005), to the extent taxable federally. Separately, distributions from eligible PA retirement plans after retirement age are not PA-taxable compensation; for IRAs, retirement age is when no federal early-withdrawal penalty applies (e.g., 59 1/2).",
+   "citation": "PA Department of Revenue, PA Personal Income Tax Guide - Interest; Gross Compensation",
+   "url": "https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/interest.html",
+   "evidence": "are now taxable as interest income",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "state_tax_retirement_age": {
+   "value": "For plans with no employer retirement criteria (e.g., IRA), qualifying retirement age is when a distribution is not subject to the federal early-withdrawal penalty (such as age 59 1/2, death, disability).",
+   "citation": "PA Personal Income Tax Guide - Gross Compensation",
+   "url": "https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/gross-compensation.html",
+   "evidence": "such as age 59 \u00bd, death, disability",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "consumer_guide": {
+   "value": "PID consumer page 'Annuities' (Consumer Help Center > Learn About Insurance).",
+   "citation": "Pennsylvania Insurance Department",
+   "url": "https://www.pa.gov/agencies/insurance/consumer-help-center/learn-about-insurance/annuities.html",
+   "evidence": "Many annuities offer a cash surrender benefit.",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "complaint_page": {
+   "value": "PID Consumer Services Bureau handles complaints against annuity producers/agents; 'File a Complaint, Ask a Question or Get Help' (Need Help page). PID press release June 28, 2024.",
+   "citation": "Pennsylvania Insurance Department",
+   "url": "https://www.pa.gov/agencies/insurance/consumer-help-center/complaints-questions-help.html",
+   "evidence": "file a complaint against a producer or agent selling annuities may visit PID's website",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "senior_protection": {
+   "value": "PID consumer warning (June 28, 2024): use the free look period to cancel and get all money back; checks should be made out to the issuing insurer, not the agent.",
+   "citation": "PID press release 'Shapiro Administration Urges Older Adults to Watch for Scams When Purchasing an Annuity' (June 28, 2024)",
+   "url": "https://www.pa.gov/agencies/insurance/newsroom/shapiro-administration-urges-older-adults-to-watch-for-scams-when-purchasing-an-annuity.html",
+   "evidence": "The check should be addressed to the company issuing",
+   "verified": true,
+   "checked": "2026-12-03"
+  }
+ },
+ "Delaware": {
+  "replacement_free_look": {
+   "value": "In a replacement of a life policy or annuity, the replacing insurer must notify the applicant of a right to an unconditional refund of all premiums within 20 days of delivery. (Standard non-replacement free-look day count not verified from a primary source; DOI says the period should be stated in the contract.)",
+   "citation": "18 Del. Admin. Code 1204, Section 7.4 (Replacement of Life Insurance)",
+   "url": "https://archive.regulations.delaware.gov/AdminCode/title18/1200/1204.shtml",
+   "evidence": "may be exercised within a period of twenty days commencing from the date of delivery",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "best_interest": {
+   "value": "Regulation 1214 (Suitability in Annuity Transactions) requires producers to act in the consumer's best interest (care, disclosure, conflict of interest, documentation); 2021 amendments (24 DE Reg. 798, 02/01/21) effective August 1, 2021.",
+   "citation": "18 Del. Admin. Code 1214, Sections 4.1 and 8.0",
+   "url": "https://archive.regulations.delaware.gov/AdminCode/title18/1200/1214.shtml",
+   "evidence": "The 2021 amendments to this regulation shall become effective on August 1, 2021",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "agent_training": {
+   "value": "Producers selling annuities must complete a one-time 4-credit Department-approved training course; new life-licensed producers may not sell annuities until it is completed.",
+   "citation": "18 Del. Admin. Code 1214, Section 5.2",
+   "url": "https://archive.regulations.delaware.gov/AdminCode/title18/1200/1214.shtml",
+   "evidence": "shall complete a one-time four (4) credit training course approved by the Department",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "replacement_review": {
+   "value": "For an exchange or replacement, the producer must weigh surrender charges, a new surrender period, lost benefits, added fees, and any exchange/replacement in the preceding 60 months.",
+   "citation": "18 Del. Admin. Code 1214, Section 4.2.4",
+   "url": "https://archive.regulations.delaware.gov/AdminCode/title18/1200/1214.shtml",
+   "evidence": "an exchange or replacement within the preceding 60 months",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "state_tax_retirement": {
+   "value": "Taxpayers 60+ may exclude up to $12,500 per person of pension and eligible retirement income (dividends, interest, capital gains, net rental income, IRA/401(k)/Keogh, 457 plans); under 60 with a pension: up to $2,000. Social Security and Railroad Retirement are not taxable in Delaware. (Tax year not stated on page.)",
+   "citation": "Delaware Division of Revenue, Personal Income Tax FAQs",
+   "url": "https://revenue.delaware.gov/frequently-asked-questions/personal-income-tax-faqs",
+   "evidence": "may not exceed $12,500 per person age 60 or over",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "consumer_guide": {
+   "value": "Delaware DOI consumer page 'Annuities' (covers fees, surrender charges, fixed deferred annuities, free look).",
+   "citation": "Delaware Department of Insurance",
+   "url": "https://insurance.delaware.gov/divisions/consumerhp/annuities/",
+   "evidence": "Take Advantage of the \u201cFree Look\u201d Provision.",
+   "verified": true,
+   "checked": "2026-12-03"
+  },
+  "complaint_page": {
+   "value": "Delaware DOI 'File a Complaint/Appeal' (Consumer Services).",
+   "citation": "Delaware Department of Insurance",
+   "url": "https://insurance.delaware.gov/consumers/filecomplaint",
+   "evidence": "File a Complaint/Appeal - Delaware Department of Insurance",
+   "verified": true,
+   "checked": "2026-12-03"
+  }
+ }
+}

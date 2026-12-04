@@ -1,0 +1,264 @@
+{
+  "_meta": {
+    "checked": "2026-12-03",
+    "states": [
+      "VA",
+      "MD",
+      "DC",
+      "WV",
+      "NC",
+      "SC"
+    ],
+    "note": "Only facts opened on primary pages 2026-12-03. Guaranty associations deliberately excluded. Anything not listed was not verified and must not be published. Premium tax on annuity considerations: not verified for any of these six; omitted."
+  },
+  "Virginia": {
+    "free_look_replacement": {
+      "value": "When an annuity replaces an existing policy or contract, the replacing insurer must give notice of a right to examine of at least 10 days from delivery, with an unconditional full refund of premiums (variable/MVA contracts: cash surrender value plus fees and charges).",
+      "citation": "14VAC5-30-51(A)(4) (Rules Governing Life Insurance and Annuity Replacements)",
+      "url": "https://law.lis.virginia.gov/admincodefull/title14/agency5/chapter30/",
+      "evidence": "notice of the right to examine the policy or contract for at least 10 days",
+      "verified": true
+    },
+    "replacement_notice": {
+      "value": "Agent must present and read Form 30-A 'Important Notice: Replacement of Life Insurance or Annuities' to the applicant no later than when taking the application; both sign it and a copy stays with the applicant.",
+      "citation": "14VAC5-30-40(B); 14VAC5-30-60(D)",
+      "url": "https://law.lis.virginia.gov/admincodefull/title14/agency5/chapter30/",
+      "evidence": "The notice shall be left with the applicant.",
+      "verified": true
+    },
+    "best_interest_standard": {
+      "value": "Virginia adopted the best-interest standard for annuity recommendations (NAIC 2020 model revisions); chapter amended effective September 1, 2021.",
+      "citation": "14VAC5-45-40(A); 14VAC5-45-10 history (Vol. 37 Iss. 23, eff. Sept. 1, 2021); authority Va. Code 12.1-13, 38.2-223",
+      "url": "https://law.lis.virginia.gov/admincodefull/title14/agency5/chapter45/",
+      "evidence": "shall act in the best interest of the consumer under the circumstances known at the time the recommendation is made",
+      "verified": true
+    },
+    "agent_training": {
+      "value": "One-time four-credit annuity suitability training course including the best interest standard; agents licensed on or after Sept 1, 2021 may not sell annuities until completed (existing agents had until March 1, 2022).",
+      "citation": "14VAC5-45-45(B)",
+      "url": "https://law.lis.virginia.gov/admincodefull/title14/agency5/chapter45/",
+      "evidence": "shall complete a one-time four-credit annuity suitability training course",
+      "verified": true
+    },
+    "replacement_review": {
+      "value": "For an exchange or replacement, the agent must weigh the whole transaction, including surrender charges, loss of benefits and whether the consumer would substantially benefit.",
+      "citation": "14VAC5-45-40(A)(1)(j)",
+      "url": "https://law.lis.virginia.gov/admincodefull/title14/agency5/chapter45/",
+      "evidence": "consumer will incur a surrender charge, be subject to the commencement of a new surrender period",
+      "verified": true
+    },
+    "complaint_page": {
+      "value": "Virginia SCC Bureau of Insurance - File a Complaint (online Insurance Complaint Portal)",
+      "citation": "State Corporation Commission, Bureau of Insurance",
+      "url": "https://www.scc.virginia.gov/consumers/insurance/file-an-insurance-complaint/",
+      "evidence": "Use our Insurance Complaint Portal to submit your complaint.",
+      "verified": true
+    },
+    "state_income_tax_age_deduction": {
+      "value": "Va. Code 58.1-322.03(5): $12,000 deduction for individuals born on or before Jan 1, 1939; for those born after Jan 1, 1939 who have reached 65, $12,000 reduced $1 for every $1 that adjusted federal AGI (federal AGI minus Social Security and certain IRC 86 benefits) exceeds $50,000 single or $75,000 married.",
+      "citation": "Code of Virginia 58.1-322.03(5)",
+      "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter3/section58.1-322.03/",
+      "evidence": "A deduction in the amount of $ 12,000 for individuals born after January 1, 1939, who have attained the age of 65.",
+      "verified": true,
+      "checked": "2026-12-03"
+    }
+  },
+  "Maryland": {
+    "free_look": {
+      "value": "10 days after delivery the owner may surrender a life policy or annuity contract for cancellation by written notice; insurer returns pro rata premium for the unexpired term (or a notice not less favorable approved by the Commissioner). Not applicable to employer plan contracts under IRC 401/403/404/501 where participation is a condition of employment.",
+      "citation": "Md. Code, Insurance 16-105",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gin/16-105.pdf",
+      "evidence": "for 10 days after the date the policy or annuity contract is delivered to the policyholder",
+      "verified": true
+    },
+    "free_look_replacement": {
+      "value": "Replacing insurer must give notice of the right to return a replacement life policy or annuity within 30 days after delivery.",
+      "citation": "COMAR 31.09.05.06A(5) (Replacement of Life Insurance and Annuities)",
+      "url": "https://regs.maryland.gov/us/md/exec/comar/31.09.05.06",
+      "evidence": "notice of the right to return the life insurance policy or annuity contract within 30 days",
+      "verified": true
+    },
+    "best_interest_standard": {
+      "value": "Maryland adopted the best-interest annuity rule: COMAR 31.09.12 regulations .01-.11 repealed and new .01-.13 adopted effective October 8, 2022 (49:8 Md. R. 501).",
+      "citation": "COMAR 31.09.12.04; chapter history",
+      "url": "https://regs.maryland.gov/us/md/exec/comar/31.09.12",
+      "evidence": "new Regulation .01—.13 adopted effective October 8, 2022 (49:8 Md. R. 501)",
+      "verified": true
+    },
+    "best_interest_text": {
+      "value": "Producer must act in the consumer's best interest when recommending an annuity.",
+      "citation": "COMAR 31.09.12.04",
+      "url": "https://regs.maryland.gov/us/md/exec/comar/31.09.12.04",
+      "evidence": "shall act in the best interest of the consumer",
+      "verified": true
+    },
+    "agent_training": {
+      "value": "One-time four-credit training course approved by the MIA; new life licensees may not sell annuities until completed.",
+      "citation": "COMAR 31.09.12.08C",
+      "url": "https://regs.maryland.gov/us/md/exec/comar/31.09.12.08",
+      "evidence": "shall complete a one-time four-credit training course approved by the Maryland Insurance Administration",
+      "verified": true
+    },
+    "state_income_tax_pension_exclusion": {
+      "value": "Age 65+ (or totally disabled) may exclude pension/annuity income from an employee retirement system qualified under IRC 401(a), 403 or 457(b), reduced by Social Security/Railroad Retirement benefits. IRAs, Roth IRAs, rollover IRAs, SEPs, Keoghs do NOT qualify (per TB 51). TB 51 (eff. Apr 10, 2025) states max $39,500 (tax year 2024); current Worksheet 13A shows max $41,200 (worksheet does not print the year). Do not publish a dollar figure without naming the tax year from the form used.",
+      "citation": "Comptroller of Maryland Technical Bulletin No. 51; Pension Exclusion Computation Worksheet (13A)",
+      "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/technical-bulletins/tb-51.pdf",
+      "evidence": "A traditional IRA, a Roth IRA, a rollover IRA ... does not qualify.",
+      "verified": true,
+      "secondary_url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/Pension-Exclusion-Worksheet.pdf",
+      "caveat": "2025 legislation (HB 355) may expand eligible sources; not verified on a primary enacted text today."
+    },
+    "state_income_tax_social_security": {
+      "value": "Social Security and Railroad Retirement benefits are not taxed in Maryland.",
+      "citation": "Comptroller of Maryland Technical Bulletin No. 51, Sec. III",
+      "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/technical-bulletins/tb-51.pdf",
+      "evidence": "Social Security benefits and Railroad Retirement benefits ... are not taxed in Maryland.",
+      "verified": true
+    },
+    "consumer_guide": {
+      "value": "A Consumer Guide to Annuities (Maryland Insurance Administration); states a legally mandated 10-day free look and that churning is against the law; online complaints at enterprise.insurance.maryland.gov/consumer/",
+      "citation": "MIA publication",
+      "url": "https://insurance.maryland.gov/Consumer/Documents/publications/consumerguidetoannuities.pdf",
+      "evidence": "All annuities sold in Maryland come with a 10-day free-look period.",
+      "verified": true,
+      "caveat": "Guide also contains guaranty association content; do not reuse that section."
+    }
+  },
+  "District of Columbia": {
+    "state_income_tax_retirement": {
+      "value": "DC's former exclusion of up to $3,000 of DC/federal pension, military retired pay or annuity income for age 62+ applies only to taxable years beginning before January 1, 2015 (no longer available). Social Security and tier 1 railroad retirement benefits taxable federally under IRC 86 are excluded from DC gross income.",
+      "citation": "D.C. Code 47-1803.02(a)(2)(N)(i) and (a)(2)(L)",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/47-1803.02",
+      "evidence": "shall apply for taxable years beginning before January 1, 2015.",
+      "verified": true
+    },
+    "complaint_page": {
+      "value": "DISB - File a Complaint or Report Fraud (online form or mail-in PDF)",
+      "citation": "DC Department of Insurance, Securities and Banking",
+      "url": "https://disb.dc.gov/service/file-complaint-or-report-fraud",
+      "evidence": "We handle home, auto, business, health, life, dental and other insurance problems.",
+      "verified": true
+    },
+    "_not_verified": "DC best-interest adoption status (26-A DCMR ch. 84), DC annuity free-look days, and DISB annuity consumer guide (disb.dc.gov/annuitiesconsumerguide returned 403) were NOT verified; omit."
+  },
+  "West Virginia": {
+    "free_look": {
+      "value": "Life or sickness and accident policies, certificates or contracts must print a notice allowing return within ten days of receipt for a premium refund; group annuities issued for plans qualified under IRC 401, 403, 408, 457 or 501 are exempt.",
+      "citation": "W. Va. Code 33-6-11b",
+      "url": "https://code.wvlegislature.gov/33-6-11B/",
+      "evidence": "return the policy, certificate or contract within ten days of its receipt",
+      "verified": true,
+      "caveat": "Section text names life and sickness/accident contracts; annuity coverage is implied by the group-annuity exemption. Phrase carefully."
+    },
+    "best_interest_standard": {
+      "value": "West Virginia's amended Suitability in Annuity Transactions rule requires producers to act in the consumer's best interest; effective June 8, 2023.",
+      "citation": "W. Va. Code R. 114-11B-1.4 and 114-11B-5",
+      "url": "https://www.wvinsurance.gov/Portals/0/114CSR11B%20Suitability%20in%20Annuity%20Transactions.pdf",
+      "evidence": "1.4. Effective Date. -- June 8, 2023.",
+      "verified": true
+    },
+    "agent_training": {
+      "value": "One-time annuity training course providing four CE credits; new life licensees may not sell annuities until it is completed; existing licensees had six months after the effective date.",
+      "citation": "W. Va. Code R. 114-11B-6.2",
+      "url": "https://www.wvinsurance.gov/Portals/0/114CSR11B%20Suitability%20in%20Annuity%20Transactions.pdf",
+      "evidence": "course providing four CE credits and provided by a CE provider",
+      "verified": true
+    },
+    "state_income_tax_social_security": {
+      "value": "Social Security decreasing modification for filers above $50,000 federal AGI ($100,000 joint): 35% TY2024, 65% TY2025, 100% TY2026. At or below those thresholds, taxable Social Security is fully exempt.",
+      "citation": "WV State Tax Department, Senior Citizen Social Security Modification; W. Va. Code 11-21-12(c)(8)",
+      "url": "https://tax.wv.gov/Individuals/SeniorCitizens/Pages/SeniorCitizenSocialSecurityModification.aspx",
+      "evidence": "Tax Year 2026: it will become a 100% decreasing modification",
+      "verified": true
+    },
+    "state_income_tax_senior_modification": {
+      "value": "Taxpayers 65+ (or certified permanently disabled) get the higher of an $8,000 modification or the sum of certain itemized decreasing modifications (e.g., taxable Social Security, certain public pension modifications).",
+      "citation": "WV State Tax Department; W. Va. Code 11-21-12(c)(9)",
+      "url": "https://tax.wv.gov/Individuals/SeniorCitizens/Pages/SeniorCitizenSocialSecurityModification.aspx",
+      "evidence": "the higher of the $8,000 modification or the sum of various itemized decreasing modifications",
+      "verified": true
+    },
+    "complaint_page": {
+      "value": "WV Offices of the Insurance Commissioner - Consumer Services (Life and Health unit handles annuity complaints; online or paper form)",
+      "citation": "WV OIC",
+      "url": "https://www.wvinsurance.gov/Consumer_Services",
+      "evidence": "life, health, dental, vision or annuity insurance",
+      "verified": true
+    }
+  },
+  "North Carolina": {
+    "free_look_disclosure": {
+      "value": "If the annuity buyer's guide and disclosure document are not given at or before application, a free-look period of at least 15 days applies (concurrent with any other free look).",
+      "citation": "N.C. Gen. Stat. 58-60-135(c) (as amended 2025-25)",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-60-135.html",
+      "evidence": "a free-look period of no less than 15 days shall be provided",
+      "verified": true
+    },
+    "best_interest_standard": {
+      "value": "11 NCAC 12 .0462 'Suitability in Annuity Transactions' carries last agency action effective January 1, 2023 (NC's adoption of the 2020 NAIC best-interest revisions per industry sources; rule text not opened today).",
+      "citation": "11 NCAC 12 .0462; OAH G.S. 150B-21.3A periodic review report for 11 NCAC 12 (comment period Nov 10 2025 - Jan 9 2026)",
+      "url": "https://www.oah.nc.gov/11-ncac-12/open",
+      "evidence": "11 NCAC 12 .0462 ... SUITABILITY IN ANNUITY TRANSACTIONS ... Eff. January 1, 2023",
+      "verified": true,
+      "caveat": "Only the rule name and effective date are verified; best-interest wording and training hours were not opened on an NC primary page."
+    },
+    "state_income_tax_social_security": {
+      "value": "Social Security and Railroad Retirement Act benefits taxed federally may be deducted on the NC return; NC does not tax this income.",
+      "citation": "NC Department of Revenue - Social Security and Railroad Retirement Benefits",
+      "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/filing-topics/social-security-and-railroad-retirement-benefits",
+      "evidence": "you may take a deduction for those benefits on your North Carolina individual income tax return",
+      "verified": true
+    },
+    "consumer_page": {
+      "value": "Annuities | NC DOI (links 'Annuities and Senior Citizens' and 'Request Assistance or File a Complaint')",
+      "citation": "NC Department of Insurance",
+      "url": "https://www.ncdoi.gov/consumers/annuities",
+      "evidence": "Request Assistance or File a Complaint",
+      "verified": true
+    }
+  },
+  "South Carolina": {
+    "free_look_replacement": {
+      "value": "Replacing insurer must give notice of the right to return a replacement policy or annuity within 30 days of delivery for an unconditional full refund (variable/MVA: cash surrender value plus fees/charges).",
+      "citation": "S.C. Code Regs. 69-12.1 (Replacement of Life Insurance and Annuities), duties of replacing insurers (4)",
+      "url": "https://www.scstatehouse.gov/coderegs/Chapter%2069.pdf",
+      "evidence": "notice of the right to return the policy or contract within thirty (30) days of the delivery",
+      "verified": true
+    },
+    "free_look_disclosure": {
+      "value": "If the Buyer's Guide and disclosure document are not given at or before application, a free look of at least 15 days applies (concurrent with any other free look).",
+      "citation": "S.C. Code Regs. 69-39 (Annuity Disclosure Regulation)",
+      "url": "https://www.scstatehouse.gov/coderegs/Chapter%2069.pdf",
+      "evidence": "a free look period of no less than fifteen (15) days shall be provided",
+      "verified": true
+    },
+    "best_interest_standard": {
+      "value": "SC Regulation 69-29 'Suitability in Annuity Transactions' requires producers to act in the consumer's best interest; amended by SCSR 46-5 Doc. No. 5065, effective May 27, 2022.",
+      "citation": "S.C. Code Regs. 69-29 Sec. I and HISTORY",
+      "url": "https://www.scstatehouse.gov/coderegs/Chapter%2069.pdf",
+      "evidence": "Amended by SCSR 46–5 Doc. No. 5065, eff May 27, 2022.",
+      "verified": true
+    },
+    "agent_training": {
+      "value": "Producers who completed an older approved annuity course had six months after May 27, 2022 to take a new four-credit course or a one-time one-credit update course.",
+      "citation": "S.C. Code Regs. 69-29 (training subsection (6))",
+      "url": "https://www.scstatehouse.gov/coderegs/Chapter%2069.pdf",
+      "evidence": "A new four (4) credit training course approved by the department of insurance after May 27, 2022",
+      "verified": true
+    },
+    "state_income_tax_retirement": {
+      "value": "Qualified retirement income deduction: up to $3,000 a year under age 65, up to $10,000 a year from age 65; separate $15,000 deduction against any SC income starting the year a resident reaches 65; federally taxed Social Security is exempt. (SCDOR release dated Nov 12, 2024, tagged Tax Season 2025. How the two age-65 deductions interact was not verified; check SC1040 instructions before publishing.)",
+      "citation": "SC Department of Revenue tax tip; S.C. Code 12-6-1170",
+      "url": "https://dor.sc.gov/tax-tips/retirees-lower-your-individual-income-tax-bill-these-five-tips",
+      "evidence": "they may claim a deduction of $15,000 against any South Carolina income",
+      "verified": true
+    },
+    "consumer_guide": {
+      "value": "SC DOI Life Insurance page lists consumer guide 'Buying Fixed Deferred Annuities'; complaints at doi.sc.gov/complaint",
+      "citation": "SC Department of Insurance",
+      "url": "https://doi.sc.gov/life",
+      "evidence": "Buying Fixed Deferred Annuities",
+      "verified": true
+    }
+  }
+}

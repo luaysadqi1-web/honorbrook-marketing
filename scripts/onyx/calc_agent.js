@@ -1,8 +1,11 @@
 /* Honorbrook calculators: "Have an agent check this" under a result (Dec 3, 2026; built by scripts/onyx/annuity_funnel.py).
+   Retirement calculator: "Book a Wealth appointment" first, then the agent-check form link.
    The calculator still saves and sends nothing by itself. Only when the visitor clicks the button are the numbers copied into
    the quote form as a hidden "Calculator numbers" field; the form then says so, with a "Leave them out" button. */
 (function(){
   var BOOK='https://www.planenroll.com/?purl=Luay-Sadqi';
+  /* retirement calculator: the Wealth booking comes first (owner, Dec 3 2026); it books into IntegrityCONNECT, the visitor picks Wealth */
+  var WEALTH='https://www.planenroll.com/schedule-appointment?purl=Luay-Sadqi#preferMeet';
   function txt(el){ return ((el&&el.textContent)||'').replace(/\s+/g,' ').trim(); }
   function summary(f){
     var out=[];
@@ -24,6 +27,13 @@
     function add(){
       var act=out.querySelector('.calc-actions'); if(!act||act.querySelector('.calc-agent')) return;
       var a=document.createElement('a'); a.className='btn-primary sans calc-agent'; a.href='#quote'; a.textContent='Have an agent check this';
+      if(f.getAttribute('data-calc')==='retire'){
+        a.textContent='Prefer a call back? Have an agent check this';
+        var w=document.createElement('a'); w.className='btn-primary sans calc-agent-wealth'; w.href=WEALTH; w.target='_blank'; w.rel='noopener'; w.setAttribute('data-hb-wealth','calculator result'); w.textContent='Book a Wealth appointment';
+        var wn=document.createElement('p'); wn.className='hb-calc-note calc-wealth-note'; wn.textContent='On PlanEnroll, choose Wealth. It asks you to sign in or make a profile first, then you pick a time.';
+        act.insertBefore(a,act.firstChild); act.insertBefore(wn,act.firstChild); act.insertBefore(w,act.firstChild);
+        return;
+      }
       var s=document.createElement('a'); s.className='calc-sec calc-agent-book'; s.href=BOOK; s.target='_blank'; s.rel='noopener'; s.textContent='Or schedule a time';
       act.insertBefore(s,act.firstChild); act.insertBefore(a,act.firstChild);
     }

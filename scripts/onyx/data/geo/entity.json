@@ -1,0 +1,821 @@
+{
+  "_note": "From scratchpad geo_spec.json (Dec 3 2026 GEO audit). Personal LinkedIn and foundingDate held until the owner confirms. Applied by scripts/onyx/geo.py. Dec 3 review: BBB, Yelp and PlanEnroll AgentBio sameAs removed until those listings show Suite 110 and (301) 615-8289.",
+  "organization": {
+    "@context": "https://schema.org",
+    "@type": "InsuranceAgency",
+    "@id": "https://honorbrook-insurance.com/#organization",
+    "name": "Honorbrook Insurance",
+    "alternateName": "Honorbrook",
+    "legalName": "Luay's Lifeline Inc.",
+    "url": "https://honorbrook-insurance.com/",
+    "logo": "https://honorbrook-insurance.com/assets/logo.svg",
+    "image": "https://honorbrook-insurance.com/assets/og-image.jpg",
+    "description": "Honorbrook Insurance is an independent insurance agency in Tysons, Virginia, licensed in 16 states and the District of Columbia. It helps people compare Medicare, under-65 health, life insurance and fixed annuities from the carriers it is appointed with. Help is by phone or video in every licensed state, and in person in Northern Virginia. Languages: English, Arabic, French, Spanish.",
+    "telephone": "+1-301-615-8289",
+    "email": "info@honorbrook-insurance.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "8609 Westwood Center Dr, Suite 110",
+      "addressLocality": "Tysons",
+      "addressRegion": "VA",
+      "postalCode": "22182",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 38.9283105,
+      "longitude": -77.2464425
+    },
+    "hasMap": "https://g.page/r/CSVdc8pCgKkAEAE/",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "09:00",
+        "closes": "14:30"
+      }
+    ],
+    "areaServed": [
+      {
+        "@type": "State",
+        "name": "Virginia"
+      },
+      {
+        "@type": "State",
+        "name": "Maryland"
+      },
+      {
+        "@type": "State",
+        "name": "West Virginia"
+      },
+      {
+        "@type": "State",
+        "name": "Georgia"
+      },
+      {
+        "@type": "State",
+        "name": "North Carolina"
+      },
+      {
+        "@type": "State",
+        "name": "South Carolina"
+      },
+      {
+        "@type": "State",
+        "name": "Texas"
+      },
+      {
+        "@type": "State",
+        "name": "Louisiana"
+      },
+      {
+        "@type": "State",
+        "name": "Alabama"
+      },
+      {
+        "@type": "State",
+        "name": "Michigan"
+      },
+      {
+        "@type": "State",
+        "name": "Indiana"
+      },
+      {
+        "@type": "State",
+        "name": "Delaware"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "District of Columbia"
+      },
+      {
+        "@type": "State",
+        "name": "Kentucky"
+      },
+      {
+        "@type": "State",
+        "name": "Pennsylvania"
+      },
+      {
+        "@type": "State",
+        "name": "Tennessee"
+      },
+      {
+        "@type": "State",
+        "name": "Florida"
+      }
+    ],
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+1-301-615-8289",
+        "email": "info@honorbrook-insurance.com",
+        "availableLanguage": [
+          "English",
+          "Arabic",
+          "French",
+          "Spanish"
+        ],
+        "areaServed": [
+          "Virginia",
+          "Maryland",
+          "West Virginia",
+          "Georgia",
+          "North Carolina",
+          "South Carolina",
+          "Texas",
+          "Louisiana",
+          "Alabama",
+          "Michigan",
+          "Indiana",
+          "Delaware",
+          "District of Columbia",
+          "Kentucky",
+          "Pennsylvania",
+          "Tennessee",
+          "Florida"
+        ]
+      }
+    ],
+    "identifier": [
+      {
+        "@type": "PropertyValue",
+        "propertyID": "Agency National Producer Number (NPN)",
+        "value": "22269925"
+      }
+    ],
+    "founder": {
+      "@id": "https://honorbrook-insurance.com/#luay-sadqi"
+    },
+    "employee": {
+      "@id": "https://honorbrook-insurance.com/#luay-sadqi"
+    },
+    "knowsLanguage": [
+      "English",
+      "Arabic",
+      "French",
+      "Spanish"
+    ],
+    "knowsAbout": [
+      "Medicare Advantage (Part C)",
+      "Medicare Supplement (Medigap)",
+      "Medicare Part D prescription drug plans",
+      "Medicare enrollment periods",
+      "ACA Marketplace health insurance",
+      "ICHRA / CHOICE Arrangement",
+      "Group health insurance and SHOP",
+      "Term life insurance",
+      "Whole life insurance",
+      "Indexed universal life (IUL)",
+      "Guaranteed universal life",
+      "Final expense life insurance",
+      "Mortgage protection life insurance",
+      "Fixed annuities",
+      "Fixed indexed annuities",
+      "Multi-year guaranteed annuities (MYGA)",
+      "Single premium immediate annuities (SPIA)",
+      "401(k), IRA and 403(b) rollovers to annuities",
+      "1035 exchanges",
+      "Long-term care insurance",
+      "Disability insurance",
+      "Hospital indemnity insurance",
+      "Cancer and critical illness insurance",
+      "Dental, vision and hearing coverage"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Insurance guidance",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Medicare plan comparison",
+            "serviceType": "Medicare insurance guidance",
+            "url": "https://honorbrook-insurance.com/medicare-advantage",
+            "provider": {
+              "@id": "https://honorbrook-insurance.com/#organization"
+            },
+            "areaServed": [
+              {
+                "@type": "State",
+                "name": "Virginia"
+              },
+              {
+                "@type": "State",
+                "name": "Maryland"
+              },
+              {
+                "@type": "State",
+                "name": "West Virginia"
+              },
+              {
+                "@type": "State",
+                "name": "Georgia"
+              },
+              {
+                "@type": "State",
+                "name": "North Carolina"
+              },
+              {
+                "@type": "State",
+                "name": "South Carolina"
+              },
+              {
+                "@type": "State",
+                "name": "Texas"
+              },
+              {
+                "@type": "State",
+                "name": "Louisiana"
+              },
+              {
+                "@type": "State",
+                "name": "Alabama"
+              },
+              {
+                "@type": "State",
+                "name": "Michigan"
+              },
+              {
+                "@type": "State",
+                "name": "Indiana"
+              },
+              {
+                "@type": "State",
+                "name": "Delaware"
+              },
+              {
+                "@type": "AdministrativeArea",
+                "name": "District of Columbia"
+              },
+              {
+                "@type": "State",
+                "name": "Kentucky"
+              },
+              {
+                "@type": "State",
+                "name": "Pennsylvania"
+              },
+              {
+                "@type": "State",
+                "name": "Tennessee"
+              },
+              {
+                "@type": "State",
+                "name": "Florida"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Under-65 health insurance (ACA Marketplace)",
+            "serviceType": "Health insurance guidance",
+            "url": "https://honorbrook-insurance.com/aca-health-insurance",
+            "provider": {
+              "@id": "https://honorbrook-insurance.com/#organization"
+            },
+            "areaServed": [
+              {
+                "@type": "State",
+                "name": "Virginia"
+              },
+              {
+                "@type": "State",
+                "name": "Maryland"
+              },
+              {
+                "@type": "State",
+                "name": "West Virginia"
+              },
+              {
+                "@type": "State",
+                "name": "Georgia"
+              },
+              {
+                "@type": "State",
+                "name": "North Carolina"
+              },
+              {
+                "@type": "State",
+                "name": "South Carolina"
+              },
+              {
+                "@type": "State",
+                "name": "Texas"
+              },
+              {
+                "@type": "State",
+                "name": "Louisiana"
+              },
+              {
+                "@type": "State",
+                "name": "Alabama"
+              },
+              {
+                "@type": "State",
+                "name": "Michigan"
+              },
+              {
+                "@type": "State",
+                "name": "Indiana"
+              },
+              {
+                "@type": "State",
+                "name": "Delaware"
+              },
+              {
+                "@type": "AdministrativeArea",
+                "name": "District of Columbia"
+              },
+              {
+                "@type": "State",
+                "name": "Kentucky"
+              },
+              {
+                "@type": "State",
+                "name": "Pennsylvania"
+              },
+              {
+                "@type": "State",
+                "name": "Tennessee"
+              },
+              {
+                "@type": "State",
+                "name": "Florida"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Life insurance",
+            "serviceType": "Life insurance guidance",
+            "url": "https://honorbrook-insurance.com/life-insurance",
+            "provider": {
+              "@id": "https://honorbrook-insurance.com/#organization"
+            },
+            "areaServed": [
+              {
+                "@type": "State",
+                "name": "Virginia"
+              },
+              {
+                "@type": "State",
+                "name": "Maryland"
+              },
+              {
+                "@type": "State",
+                "name": "West Virginia"
+              },
+              {
+                "@type": "State",
+                "name": "Georgia"
+              },
+              {
+                "@type": "State",
+                "name": "North Carolina"
+              },
+              {
+                "@type": "State",
+                "name": "South Carolina"
+              },
+              {
+                "@type": "State",
+                "name": "Texas"
+              },
+              {
+                "@type": "State",
+                "name": "Louisiana"
+              },
+              {
+                "@type": "State",
+                "name": "Alabama"
+              },
+              {
+                "@type": "State",
+                "name": "Michigan"
+              },
+              {
+                "@type": "State",
+                "name": "Indiana"
+              },
+              {
+                "@type": "State",
+                "name": "Delaware"
+              },
+              {
+                "@type": "AdministrativeArea",
+                "name": "District of Columbia"
+              },
+              {
+                "@type": "State",
+                "name": "Kentucky"
+              },
+              {
+                "@type": "State",
+                "name": "Pennsylvania"
+              },
+              {
+                "@type": "State",
+                "name": "Tennessee"
+              },
+              {
+                "@type": "State",
+                "name": "Florida"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Fixed and fixed indexed annuities",
+            "serviceType": "Annuity guidance",
+            "url": "https://honorbrook-insurance.com/annuities",
+            "provider": {
+              "@id": "https://honorbrook-insurance.com/#organization"
+            },
+            "areaServed": [
+              {
+                "@type": "State",
+                "name": "Virginia"
+              },
+              {
+                "@type": "State",
+                "name": "Maryland"
+              },
+              {
+                "@type": "State",
+                "name": "West Virginia"
+              },
+              {
+                "@type": "State",
+                "name": "Georgia"
+              },
+              {
+                "@type": "State",
+                "name": "North Carolina"
+              },
+              {
+                "@type": "State",
+                "name": "South Carolina"
+              },
+              {
+                "@type": "State",
+                "name": "Texas"
+              },
+              {
+                "@type": "State",
+                "name": "Louisiana"
+              },
+              {
+                "@type": "State",
+                "name": "Alabama"
+              },
+              {
+                "@type": "State",
+                "name": "Michigan"
+              },
+              {
+                "@type": "State",
+                "name": "Indiana"
+              },
+              {
+                "@type": "State",
+                "name": "Delaware"
+              },
+              {
+                "@type": "AdministrativeArea",
+                "name": "District of Columbia"
+              },
+              {
+                "@type": "State",
+                "name": "Kentucky"
+              },
+              {
+                "@type": "State",
+                "name": "Pennsylvania"
+              },
+              {
+                "@type": "State",
+                "name": "Tennessee"
+              },
+              {
+                "@type": "State",
+                "name": "Florida"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Retirement account rollover to an annuity",
+            "serviceType": "Annuity guidance",
+            "url": "https://honorbrook-insurance.com/retirement-rollover-annuity",
+            "provider": {
+              "@id": "https://honorbrook-insurance.com/#organization"
+            },
+            "areaServed": [
+              {
+                "@type": "State",
+                "name": "Virginia"
+              },
+              {
+                "@type": "State",
+                "name": "Maryland"
+              },
+              {
+                "@type": "State",
+                "name": "West Virginia"
+              },
+              {
+                "@type": "State",
+                "name": "Georgia"
+              },
+              {
+                "@type": "State",
+                "name": "North Carolina"
+              },
+              {
+                "@type": "State",
+                "name": "South Carolina"
+              },
+              {
+                "@type": "State",
+                "name": "Texas"
+              },
+              {
+                "@type": "State",
+                "name": "Louisiana"
+              },
+              {
+                "@type": "State",
+                "name": "Alabama"
+              },
+              {
+                "@type": "State",
+                "name": "Michigan"
+              },
+              {
+                "@type": "State",
+                "name": "Indiana"
+              },
+              {
+                "@type": "State",
+                "name": "Delaware"
+              },
+              {
+                "@type": "AdministrativeArea",
+                "name": "District of Columbia"
+              },
+              {
+                "@type": "State",
+                "name": "Kentucky"
+              },
+              {
+                "@type": "State",
+                "name": "Pennsylvania"
+              },
+              {
+                "@type": "State",
+                "name": "Tennessee"
+              },
+              {
+                "@type": "State",
+                "name": "Florida"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Single-premium annuities (MYGA, SPIA)",
+            "serviceType": "Annuity guidance",
+            "url": "https://honorbrook-insurance.com/single-premium-annuities",
+            "provider": {
+              "@id": "https://honorbrook-insurance.com/#organization"
+            },
+            "areaServed": [
+              {
+                "@type": "State",
+                "name": "Virginia"
+              },
+              {
+                "@type": "State",
+                "name": "Maryland"
+              },
+              {
+                "@type": "State",
+                "name": "West Virginia"
+              },
+              {
+                "@type": "State",
+                "name": "Georgia"
+              },
+              {
+                "@type": "State",
+                "name": "North Carolina"
+              },
+              {
+                "@type": "State",
+                "name": "South Carolina"
+              },
+              {
+                "@type": "State",
+                "name": "Texas"
+              },
+              {
+                "@type": "State",
+                "name": "Louisiana"
+              },
+              {
+                "@type": "State",
+                "name": "Alabama"
+              },
+              {
+                "@type": "State",
+                "name": "Michigan"
+              },
+              {
+                "@type": "State",
+                "name": "Indiana"
+              },
+              {
+                "@type": "State",
+                "name": "Delaware"
+              },
+              {
+                "@type": "AdministrativeArea",
+                "name": "District of Columbia"
+              },
+              {
+                "@type": "State",
+                "name": "Kentucky"
+              },
+              {
+                "@type": "State",
+                "name": "Pennsylvania"
+              },
+              {
+                "@type": "State",
+                "name": "Tennessee"
+              },
+              {
+                "@type": "State",
+                "name": "Florida"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "sameAs": [
+      "https://www.facebook.com/HonorbrookInsurance",
+      "https://www.instagram.com/honorbrookinsurance",
+      "https://www.linkedin.com/company/honorbrook-insurance",
+      "https://www.tiktok.com/@honorbrookinsurance",
+      "https://g.page/r/CSVdc8pCgKkAEAE/"
+    ]
+  },
+  "person": {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://honorbrook-insurance.com/#luay-sadqi",
+    "name": "Luay Sadqi",
+    "jobTitle": "Licensed Insurance Agent",
+    "description": "Licensed independent insurance agent and founder of Honorbrook Insurance in Tysons, Virginia. Helps people compare Medicare, health, life insurance and annuities in 16 states and DC.",
+    "url": "https://honorbrook-insurance.com/about",
+    "image": "https://honorbrook-insurance.com/assets/luay-sadqi.jpg",
+    "worksFor": {
+      "@id": "https://honorbrook-insurance.com/#organization"
+    },
+    "identifier": [
+      {
+        "@type": "PropertyValue",
+        "propertyID": "National Producer Number (NPN)",
+        "value": "21370662"
+      }
+    ],
+    "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Insurance agent",
+      "occupationalCategory": "41-3021 Insurance Sales Agents"
+    },
+    "knowsLanguage": [
+      "English",
+      "Arabic",
+      "French",
+      "Spanish"
+    ],
+    "knowsAbout": [
+      "Medicare Advantage",
+      "Medicare Supplement (Medigap)",
+      "Medicare Part D",
+      "ACA Marketplace health insurance",
+      "Term life insurance",
+      "Indexed universal life",
+      "Final expense insurance",
+      "Fixed indexed annuities",
+      "Multi-year guaranteed annuities (MYGA)",
+      "Retirement rollovers"
+    ],
+    "areaServed": [
+      {
+        "@type": "State",
+        "name": "Virginia"
+      },
+      {
+        "@type": "State",
+        "name": "Maryland"
+      },
+      {
+        "@type": "State",
+        "name": "West Virginia"
+      },
+      {
+        "@type": "State",
+        "name": "Georgia"
+      },
+      {
+        "@type": "State",
+        "name": "North Carolina"
+      },
+      {
+        "@type": "State",
+        "name": "South Carolina"
+      },
+      {
+        "@type": "State",
+        "name": "Texas"
+      },
+      {
+        "@type": "State",
+        "name": "Louisiana"
+      },
+      {
+        "@type": "State",
+        "name": "Alabama"
+      },
+      {
+        "@type": "State",
+        "name": "Michigan"
+      },
+      {
+        "@type": "State",
+        "name": "Indiana"
+      },
+      {
+        "@type": "State",
+        "name": "Delaware"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "District of Columbia"
+      },
+      {
+        "@type": "State",
+        "name": "Kentucky"
+      },
+      {
+        "@type": "State",
+        "name": "Pennsylvania"
+      },
+      {
+        "@type": "State",
+        "name": "Tennessee"
+      },
+      {
+        "@type": "State",
+        "name": "Florida"
+      }
+    ],
+    "sameAs": []
+  }
+}

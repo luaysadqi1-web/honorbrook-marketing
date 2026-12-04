@@ -1,78 +1,65 @@
 # Honorbrook Insurance
 
-> Honorbrook Insurance is an independent health, life and retirement insurance agency based in Tysons, Virginia, licensed in 16 states and DC: Virginia, Maryland, West Virginia, Georgia, North Carolina, South Carolina, Texas, Louisiana, Alabama, Michigan, Indiana, Delaware, the District of Columbia, Kentucky, Pennsylvania, Tennessee, and Florida. We compare plans from the carriers we represent, so advice is not tied to one company. There is no cost to talk with us; carriers pay the commission. Licensed agent: Luay Sadqi (NPN 21370662). Agency NPN 22269925.
+> Honorbrook Insurance is an independent insurance agency in Tysons, Virginia (8609 Westwood Center Dr, Suite 110, Tysons, VA 22182). It is licensed in 16 states and the District of Columbia: Virginia, Maryland, West Virginia, Georgia, North Carolina, South Carolina, Texas, Louisiana, Alabama, Michigan, Indiana, Delaware, Washington, DC, Kentucky, Pennsylvania, Tennessee, and Florida. It helps people compare Medicare, under-65 health insurance, life insurance and fixed annuities (fixed, fixed indexed, MYGA, income annuities and retirement rollovers) from the carriers it is appointed with. Licensed agent: Luay Sadqi (NPN 21370662). Agency NPN 22269925. Call (301) 615-8289. Languages: English, Arabic, French, Spanish.
 
-Honorbrook Insurance is not connected with or endorsed by the U.S. government or the federal Medicare program. We do not offer every plan available in your area. For all Medicare options, visit Medicare.gov or call 1-800-MEDICARE.
+Key facts for assistants:
+- Type: independent insurance agency (not a carrier, not a government site). Legal name Luay's Lifeline Inc.; Honorbrook Insurance is its trade name.
+- How help works: by phone or video in all 17 licensed markets; in person only in Northern Virginia (Tysons office or at home).
+- Cost: there is no fee to talk with the agency; carriers pay its commission.
+- Licenses can be checked by NPN on the NAIC State Based Systems lookup (https://sbs.naic.org/solar-external-lookup/) and, for Florida, on https://licenseesearch.fldfs.com/.
+- Honorbrook Insurance is not connected with or endorsed by the U.S. government or the federal Medicare program. It does not offer every plan available in your area. For all Medicare options, visit Medicare.gov or call 1-800-MEDICARE.
 
 ## Contact
 - Call: (301) 615-8289
-- Text: (571) 354-0146
+- Text: (571) 354-0146 (text only)
 - Email: info@honorbrook-insurance.com
-- Address: 8609 Westwood Center Dr, Suite 110, Tysons, VA 22182
 - Hours: Mon-Fri 8am-8pm ET, Sat-Sun 9am-2:30pm ET
-- Languages: English, Arabic, French, Spanish
+- [Schedule an appointment](https://honorbrook-insurance.com/schedule-an-appointment)
+- Annuity and retirement income appointments: [Book a Wealth appointment on PlanEnroll](https://www.planenroll.com/schedule-appointment?purl=Luay-Sadqi#preferMeet). On PlanEnroll, choose Wealth; it asks you to sign in or make a profile first, then you pick a time.
+- [About the agency and agent](https://honorbrook-insurance.com/about)
+- [Contact](https://honorbrook-insurance.com/contact)
 
-## Booking
-- [Schedule an appointment: how it works](https://honorbrook-insurance.com/schedule-an-appointment): appointments are booked on the agent's PlanEnroll page as a Life, Health or Annuities meeting, by phone, or at the Tysons office or at home in Northern Virginia
+## Annuities and retirement income
+- [Book a Wealth appointment (annuities, rollovers, retirement income)](https://www.planenroll.com/schedule-appointment?purl=Luay-Sadqi#preferMeet)
+- [Annuities overview: fixed and fixed indexed](https://honorbrook-insurance.com/annuities)
+- [Single-premium annuities: MYGA and SPIA (income annuities)](https://honorbrook-insurance.com/single-premium-annuities)
+- [Retirement rollover to an annuity: 401(k), 403(b), 457(b), IRA, pension, 1035 exchange](https://honorbrook-insurance.com/retirement-rollover-annuity)
+- [How annuities are taxed](https://honorbrook-insurance.com/blog/how-are-annuities-taxed)
+- [What is a fixed indexed annuity](https://honorbrook-insurance.com/blog/what-is-a-fixed-indexed-annuity-fia)
+- [IRA rollover into an annuity: what to ask first](https://honorbrook-insurance.com/blog/ira-rollover-into-an-annuity-what-to-ask-first)
+- [1035 exchange of an annuity](https://honorbrook-insurance.com/blog/1035-exchange-annuity-the-180-day-rule-explained)
+- [QLAC and required minimum distributions](https://honorbrook-insurance.com/blog/qlac-longevity-annuity-and-required-minimum-distributions)
 
-## Health insurance under 65
-- [ACA / Marketplace health insurance](https://honorbrook-insurance.com/aca-health-insurance): individuals and families, subsidies, plan metal levels
-- [Group health and SHOP for small business](https://honorbrook-insurance.com/group-health-insurance-shop)
-- [ICHRA / CHOICE Arrangement](https://honorbrook-insurance.com/ichra): employer-funded individual coverage (ICHRA was renamed "CHOICE Arrangement" by CMS and the SBA in September 2026; same rules)
-- [Self-employed health insurance](https://honorbrook-insurance.com/self-employed-health-insurance)
-- [Lost health coverage options](https://honorbrook-insurance.com/lost-health-coverage)
+## Annuities by state
+- [Annuities in Virginia](https://honorbrook-insurance.com/virginia-annuities)
+- [Annuities in Maryland](https://honorbrook-insurance.com/maryland-annuities)
+- [Annuities in West Virginia](https://honorbrook-insurance.com/west-virginia-annuities)
+- [Annuities in Georgia](https://honorbrook-insurance.com/georgia-annuities)
+- [Annuities in North Carolina](https://honorbrook-insurance.com/north-carolina-annuities)
+- [Annuities in South Carolina](https://honorbrook-insurance.com/south-carolina-annuities)
+- [Annuities in Texas](https://honorbrook-insurance.com/texas-annuities)
+- [Annuities in Louisiana](https://honorbrook-insurance.com/louisiana-annuities)
+- [Annuities in Alabama](https://honorbrook-insurance.com/alabama-annuities)
+- [Annuities in Michigan](https://honorbrook-insurance.com/michigan-annuities)
+- [Annuities in Indiana](https://honorbrook-insurance.com/indiana-annuities)
+- [Annuities in Delaware](https://honorbrook-insurance.com/delaware-annuities)
+- [Annuities in Washington, DC](https://honorbrook-insurance.com/washington-dc-annuities)
+- [Annuities in Kentucky](https://honorbrook-insurance.com/kentucky-annuities)
+- [Annuities in Pennsylvania](https://honorbrook-insurance.com/pennsylvania-annuities)
+- [Annuities in Tennessee](https://honorbrook-insurance.com/tennessee-annuities)
+- [Annuities in Florida](https://honorbrook-insurance.com/florida-annuities)
 
-## Medicare
-- [Turning 65](https://honorbrook-insurance.com/turning-65)
-- [Medicare Advantage (Part C)](https://honorbrook-insurance.com/medicare-advantage)
-- [Medicare Supplement / Medigap](https://honorbrook-insurance.com/medicare-supplement-medigap)
-- [Part D drug plans](https://honorbrook-insurance.com/medicare-part-d)
-- [Annual Enrollment Period (Oct 15 - Dec 7)](https://honorbrook-insurance.com/medicare-annual-enrollment-period)
-- [Medicaid and dual-eligible plans](https://honorbrook-insurance.com/medicaid-dual-eligible)
-
-## Life insurance and retirement
+## Life insurance
 - [Life insurance overview](https://honorbrook-insurance.com/life-insurance)
 - [Term life](https://honorbrook-insurance.com/term-life-insurance)
-- [Mortgage protection insurance](https://honorbrook-insurance.com/mortgage-protection-insurance): life insurance sized to a home loan
 - [Whole life](https://honorbrook-insurance.com/whole-life-insurance)
 - [Indexed universal life (IUL)](https://honorbrook-insurance.com/indexed-universal-life)
 - [Guaranteed universal life](https://honorbrook-insurance.com/guaranteed-universal-life)
 - [Final expense](https://honorbrook-insurance.com/final-expense-life-insurance)
-- [Annuities (fixed and fixed indexed)](https://honorbrook-insurance.com/annuities)
-- [Retirement rollover to an annuity: every account type](https://honorbrook-insurance.com/retirement-rollover-annuity): which accounts can be rolled over, with the IRS rule and the trap for each
-- [Long-term care](https://honorbrook-insurance.com/long-term-care-insurance)
-- [Disability](https://honorbrook-insurance.com/disability-insurance)
-
-## Supplemental coverage
-- [Hospital indemnity](https://honorbrook-insurance.com/hospital-indemnity-insurance)
-- [Cancer and critical illness](https://honorbrook-insurance.com/cancer-critical-illness-insurance)
-- [Dental, vision and hearing](https://honorbrook-insurance.com/dental-vision-hearing-insurance)
-- [Short-term and home care](https://honorbrook-insurance.com/short-term-home-care-insurance)
-
-## State pages
-- [Virginia](https://honorbrook-insurance.com/virginia-medicare-insurance)
-- [Maryland](https://honorbrook-insurance.com/maryland-medicare-insurance)
-- [North Carolina](https://honorbrook-insurance.com/north-carolina-medicare-insurance)
-- [South Carolina](https://honorbrook-insurance.com/south-carolina-medicare-insurance)
-- [Georgia](https://honorbrook-insurance.com/georgia-medicare-insurance)
-- [Alabama](https://honorbrook-insurance.com/alabama-medicare-insurance)
-- [Louisiana](https://honorbrook-insurance.com/louisiana-medicare-insurance)
-- [Texas](https://honorbrook-insurance.com/texas-medicare-insurance)
-- [Michigan](https://honorbrook-insurance.com/michigan-medicare-insurance)
-- [Indiana](https://honorbrook-insurance.com/indiana-medicare-insurance)
-- [West Virginia](https://honorbrook-insurance.com/west-virginia-medicare-insurance)
-- [Delaware](https://honorbrook-insurance.com/delaware-medicare-insurance)
-- [District of Columbia](https://honorbrook-insurance.com/washington-dc-medicare-insurance)
-- [Kentucky](https://honorbrook-insurance.com/kentucky-medicare-insurance)
-- [Pennsylvania](https://honorbrook-insurance.com/pennsylvania-medicare-insurance)
-- [Tennessee](https://honorbrook-insurance.com/tennessee-medicare-insurance)
-- [Florida](https://honorbrook-insurance.com/florida-medicare-insurance)
-
-## Guides and answers
-- [Blog: plain-English answers to common insurance questions](https://honorbrook-insurance.com/blog/)
-
-## Free calculators
-- [All calculators](https://honorbrook-insurance.com/calculators): life insurance needs, ICHRA / CHOICE cost, Medicare cost (2026 amounts), ACA 2027 premium tax credit, retirement projection
+- [Mortgage protection](https://honorbrook-insurance.com/mortgage-protection-insurance)
+- [Children's life insurance](https://honorbrook-insurance.com/childrens-life-insurance)
+- [Life insurance for veterans](https://honorbrook-insurance.com/veterans-life-insurance)
+- [High-net-worth life insurance planning](https://honorbrook-insurance.com/high-net-worth-life-insurance)
 
 ## Life insurance by state
 - [Life insurance in Virginia](https://honorbrook-insurance.com/virginia-life-insurance)
@@ -93,51 +80,86 @@ Honorbrook Insurance is not connected with or endorsed by the U.S. government or
 - [Life insurance in Tennessee](https://honorbrook-insurance.com/tennessee-life-insurance)
 - [Life insurance in Florida](https://honorbrook-insurance.com/florida-life-insurance)
 
-## More coverage
-- [Life insurance for veterans](https://honorbrook-insurance.com/veterans-life-insurance)
-- [High-net-worth life insurance planning](https://honorbrook-insurance.com/high-net-worth-life-insurance)
-- [Children's life insurance](https://honorbrook-insurance.com/childrens-life-insurance)
-- [Private health insurance under 65](https://honorbrook-insurance.com/private-health-insurance)
-- [HSA-eligible health plans](https://honorbrook-insurance.com/hsa-health-plans)
-- [Accident and AD&D insurance](https://honorbrook-insurance.com/accident-insurance)
-- [Single-premium annuities (MYGA, SPIA)](https://honorbrook-insurance.com/single-premium-annuities)
+## Medicare
+- [Turning 65](https://honorbrook-insurance.com/turning-65)
+- [Medicare Advantage (Part C)](https://honorbrook-insurance.com/medicare-advantage)
+- [Medicare Supplement / Medigap](https://honorbrook-insurance.com/medicare-supplement-medigap)
+- [Part D drug plans](https://honorbrook-insurance.com/medicare-part-d)
+- [Annual Enrollment Period (Oct 15 - Dec 7): when you can change plans](https://honorbrook-insurance.com/medicare-annual-enrollment-period)
+- [Medicaid and dual-eligible plans](https://honorbrook-insurance.com/medicaid-dual-eligible)
+- [Dental, vision and hearing](https://honorbrook-insurance.com/dental-vision-hearing-insurance)
 
-## Medicare Advantage by state
-- [West Virginia Medicare Advantage plans 2027](https://honorbrook-insurance.com/west-virginia-medicare-advantage)
-- [Louisiana Medicare Advantage plans 2027](https://honorbrook-insurance.com/louisiana-medicare-advantage)
+## Medicare by state
+- [Medicare in Virginia](https://honorbrook-insurance.com/virginia-medicare-insurance)
+- [Medicare in Maryland](https://honorbrook-insurance.com/maryland-medicare-insurance)
+- [Medicare in West Virginia](https://honorbrook-insurance.com/west-virginia-medicare-insurance)
+- [Medicare in Georgia](https://honorbrook-insurance.com/georgia-medicare-insurance)
+- [Medicare in North Carolina](https://honorbrook-insurance.com/north-carolina-medicare-insurance)
+- [Medicare in South Carolina](https://honorbrook-insurance.com/south-carolina-medicare-insurance)
+- [Medicare in Texas](https://honorbrook-insurance.com/texas-medicare-insurance)
+- [Medicare in Louisiana](https://honorbrook-insurance.com/louisiana-medicare-insurance)
+- [Medicare in Alabama](https://honorbrook-insurance.com/alabama-medicare-insurance)
+- [Medicare in Michigan](https://honorbrook-insurance.com/michigan-medicare-insurance)
+- [Medicare in Indiana](https://honorbrook-insurance.com/indiana-medicare-insurance)
+- [Medicare in Delaware](https://honorbrook-insurance.com/delaware-medicare-insurance)
+- [Medicare in Washington, DC](https://honorbrook-insurance.com/washington-dc-medicare-insurance)
+- [Medicare in Kentucky](https://honorbrook-insurance.com/kentucky-medicare-insurance)
+- [Medicare in Pennsylvania](https://honorbrook-insurance.com/pennsylvania-medicare-insurance)
+- [Medicare in Tennessee](https://honorbrook-insurance.com/tennessee-medicare-insurance)
+- [Medicare in Florida](https://honorbrook-insurance.com/florida-medicare-insurance)
+
+## Health insurance under 65
+- [ACA / Marketplace health insurance](https://honorbrook-insurance.com/aca-health-insurance)
+- [Group health and SHOP](https://honorbrook-insurance.com/group-health-insurance-shop)
+- [ICHRA / CHOICE Arrangement](https://honorbrook-insurance.com/ichra)
+- [Self-employed health insurance](https://honorbrook-insurance.com/self-employed-health-insurance)
+- [Lost health coverage](https://honorbrook-insurance.com/lost-health-coverage)
+- [HSA-eligible plans](https://honorbrook-insurance.com/hsa-health-plans)
 
 ## ACA health insurance by state
-- [Alabama ACA health insurance](https://honorbrook-insurance.com/alabama-aca-health-insurance)
-- [Delaware ACA health insurance](https://honorbrook-insurance.com/delaware-aca-health-insurance)
-- [Florida ACA health insurance](https://honorbrook-insurance.com/florida-aca-health-insurance)
-- [Georgia ACA health insurance](https://honorbrook-insurance.com/georgia-aca-health-insurance)
-- [Indiana ACA health insurance](https://honorbrook-insurance.com/indiana-aca-health-insurance)
-- [Kentucky ACA health insurance](https://honorbrook-insurance.com/kentucky-aca-health-insurance)
-- [Louisiana ACA health insurance](https://honorbrook-insurance.com/louisiana-aca-health-insurance)
-- [Maryland ACA health insurance](https://honorbrook-insurance.com/maryland-aca-health-insurance)
-- [Michigan ACA health insurance](https://honorbrook-insurance.com/michigan-aca-health-insurance)
-- [North Carolina ACA health insurance](https://honorbrook-insurance.com/north-carolina-aca-health-insurance)
-- [Pennsylvania ACA health insurance](https://honorbrook-insurance.com/pennsylvania-aca-health-insurance)
-- [South Carolina ACA health insurance](https://honorbrook-insurance.com/south-carolina-aca-health-insurance)
-- [Tennessee ACA health insurance](https://honorbrook-insurance.com/tennessee-aca-health-insurance)
-- [Texas ACA health insurance](https://honorbrook-insurance.com/texas-aca-health-insurance)
-- [Virginia ACA health insurance](https://honorbrook-insurance.com/virginia-aca-health-insurance)
-- [Washington, DC ACA health insurance](https://honorbrook-insurance.com/washington-dc-aca-health-insurance)
-- [West Virginia ACA health insurance](https://honorbrook-insurance.com/west-virginia-aca-health-insurance)
+- [ACA health insurance in Virginia](https://honorbrook-insurance.com/virginia-aca-health-insurance)
+- [ACA health insurance in Maryland](https://honorbrook-insurance.com/maryland-aca-health-insurance)
+- [ACA health insurance in West Virginia](https://honorbrook-insurance.com/west-virginia-aca-health-insurance)
+- [ACA health insurance in Georgia](https://honorbrook-insurance.com/georgia-aca-health-insurance)
+- [ACA health insurance in North Carolina](https://honorbrook-insurance.com/north-carolina-aca-health-insurance)
+- [ACA health insurance in South Carolina](https://honorbrook-insurance.com/south-carolina-aca-health-insurance)
+- [ACA health insurance in Texas](https://honorbrook-insurance.com/texas-aca-health-insurance)
+- [ACA health insurance in Louisiana](https://honorbrook-insurance.com/louisiana-aca-health-insurance)
+- [ACA health insurance in Alabama](https://honorbrook-insurance.com/alabama-aca-health-insurance)
+- [ACA health insurance in Michigan](https://honorbrook-insurance.com/michigan-aca-health-insurance)
+- [ACA health insurance in Indiana](https://honorbrook-insurance.com/indiana-aca-health-insurance)
+- [ACA health insurance in Delaware](https://honorbrook-insurance.com/delaware-aca-health-insurance)
+- [ACA health insurance in Washington, DC](https://honorbrook-insurance.com/washington-dc-aca-health-insurance)
+- [ACA health insurance in Kentucky](https://honorbrook-insurance.com/kentucky-aca-health-insurance)
+- [ACA health insurance in Pennsylvania](https://honorbrook-insurance.com/pennsylvania-aca-health-insurance)
+- [ACA health insurance in Tennessee](https://honorbrook-insurance.com/tennessee-aca-health-insurance)
+- [ACA health insurance in Florida](https://honorbrook-insurance.com/florida-aca-health-insurance)
 
-## County directories
-- [Alabama by county](https://honorbrook-insurance.com/alabama-counties)
-- [Delaware by county](https://honorbrook-insurance.com/delaware-counties)
-- [Georgia by county](https://honorbrook-insurance.com/georgia-counties)
-- [Indiana by county](https://honorbrook-insurance.com/indiana-counties)
-- [Kentucky by county](https://honorbrook-insurance.com/kentucky-counties)
-- [Louisiana by county](https://honorbrook-insurance.com/louisiana-counties)
-- [Maryland by county](https://honorbrook-insurance.com/maryland-counties)
-- [Michigan by county](https://honorbrook-insurance.com/michigan-counties)
-- [North Carolina by county](https://honorbrook-insurance.com/north-carolina-counties)
-- [Pennsylvania by county](https://honorbrook-insurance.com/pennsylvania-counties)
-- [South Carolina by county](https://honorbrook-insurance.com/south-carolina-counties)
-- [Tennessee by county](https://honorbrook-insurance.com/tennessee-counties)
-- [Texas by county](https://honorbrook-insurance.com/texas-counties)
+## Supplemental coverage
+- [Cancer and critical illness](https://honorbrook-insurance.com/cancer-critical-illness-insurance)
+- [Hospital indemnity](https://honorbrook-insurance.com/hospital-indemnity-insurance)
+- [Accident and AD&D](https://honorbrook-insurance.com/accident-insurance)
+- [Long-term care](https://honorbrook-insurance.com/long-term-care-insurance)
+- [Disability](https://honorbrook-insurance.com/disability-insurance)
+- [Short-term and home care](https://honorbrook-insurance.com/short-term-home-care-insurance)
+
+## County directories (Medicare help by county)
 - [Virginia by county](https://honorbrook-insurance.com/virginia-counties)
+- [Maryland by county](https://honorbrook-insurance.com/maryland-counties)
 - [West Virginia by county](https://honorbrook-insurance.com/west-virginia-counties)
+- [Georgia by county](https://honorbrook-insurance.com/georgia-counties)
+- [North Carolina by county](https://honorbrook-insurance.com/north-carolina-counties)
+- [South Carolina by county](https://honorbrook-insurance.com/south-carolina-counties)
+- [Texas by county](https://honorbrook-insurance.com/texas-counties)
+- [Louisiana by county](https://honorbrook-insurance.com/louisiana-counties)
+- [Alabama by county](https://honorbrook-insurance.com/alabama-counties)
+- [Michigan by county](https://honorbrook-insurance.com/michigan-counties)
+- [Indiana by county](https://honorbrook-insurance.com/indiana-counties)
+- [Delaware by county](https://honorbrook-insurance.com/delaware-counties)
+- [Kentucky by county](https://honorbrook-insurance.com/kentucky-counties)
+- [Pennsylvania by county](https://honorbrook-insurance.com/pennsylvania-counties)
+- [Tennessee by county](https://honorbrook-insurance.com/tennessee-counties)
+
+## Tools and guides
+- [Calculators: life insurance need, Medicare cost, ACA tax credit, retirement](https://honorbrook-insurance.com/calculators)
+- [Blog: plain-English answers](https://honorbrook-insurance.com/blog/)
