@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-13",
+  "generated": "2026-12-06T06:23:03",
+  "source": "weekly-generator",
+  "items": [
+    {
+      "id": "3e3bf93fe9",
+      "platform": "gbp",
+      "pillar": "trust-brand",
+      "text": "How are we paid? You do not pay us a fee to help you choose coverage. Like most independent agents, we are paid by the insurance company whose plan you choose, and for most health plans the price is set by the carrier, not by who you enroll with. That lets us focus on fit, including telling you when to keep what you have. Licensed in 11 states, office in Tysons. Call (571) 354-0146.",
+      "note": "",
+      "status": "pending",
+      "post_id": null,
+      "blocks": [],
+      "cta": "CALL",
+      "image": "../social-assets/infographics/how-we-are-paid-8cdab97c.png",
+      "image_url": "https://honorbrook-insurance.com/assets/infographics/how-we-are-paid-8cdab97c.png",
+      "image_alt": "Honorbrook Insurance graphic. How are we paid?. You pay us no fee to help you choose; Carriers pay agents; Fit comes first."
+    }
+  ]
+}
