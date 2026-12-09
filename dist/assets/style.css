@@ -942,3 +942,12 @@ html body .hb-verify ul{margin:0;padding-left:20px;font-size:16.5px}
 html body .hb-verify li{margin:4px 0}
 html body .hb-verify a{color:#f4f5f7;text-decoration:underline;text-underline-offset:4px}
 
+
+/* booking.py (Dec 4 2026): no-login booking first */
+.hb-book-note{font-size:15px;line-height:1.45;margin:10px 0 0;opacity:.88}
+.hb-ty-book{margin:18px 0 10px}.hb-ty-btn{font-size:21px;padding:18px 34px;display:inline-block;text-align:center}
+.hb-ty-alt .btn-ghost{display:inline-block;margin:6px 10px 6px 0}
+/* phone bottom bar: booking first and solid, Call and Text outlined */
+html body .sticky-call.hb-bk1 a.bk{background:var(--btn);color:#050506;border:1px solid rgba(255,255,255,.7);box-shadow:inset 0 1px 0 #fff}
+html body .sticky-call.hb-bk1 a[href^="tel:"]{background:rgba(255,255,255,.06);color:#f4f5f7;border:1px solid var(--hair2);box-shadow:none}
+@media(max-width:560px){.hb-ty-btn,.hero-ctas .hb-book-btn,.hb-ty-alt .btn-ghost{display:block;width:100%;box-sizing:border-box;text-align:center;margin-right:0}}

@@ -11,7 +11,7 @@
   var ENDPOINT = "/.netlify/functions/chat";
   var PHONE = "(301) 615-8289";
   var GREETING =
-    "Hi, I'm Brook 👋 — Honorbrook's assistant. I can answer questions about Medicare, ICHRA, ACA, life insurance and more, or set up a free callback with a licensed agent. What brings you in today?";
+    "Hi, I'm Brook 👋 — Honorbrook's assistant. I can answer questions about Medicare, ICHRA, ACA, life insurance and more, or set up a callback with a licensed agent. What brings you in today?";
 
   // conversation history sent to the function (role/content pairs)
   var history = [];
@@ -271,7 +271,7 @@
   var skip=/^\/(thank-you|thank-you-life|privacy-policy|terms|404|contact)$/.test(path);
   function get(k){ try{return localStorage.getItem(k);}catch(e){return null;} }
   function put(k,v){ try{localStorage.setItem(k,v);}catch(e){} }
-  var CAL='https://www.planenroll.com/schedule-appointment?purl=Luay-Sadqi#preferMeet';
+  var CAL='https://calendar.google.com/calendar/appointments/schedules/AcZssZ29x7XnWsKaAIxIOeIfgoXQUJIy2-RNRZSWgwXnIGTAfv6HQAWsa5wXqVT2eRRpQPW-7-3SJRWP';
   var SUB='<form class="hb-sub-form" action="https://formspree.io/f/xgobjlba" method="POST" data-inline data-event="blog_subscribe">'+
     '<input type="hidden" name="_subject" value="New blog subscriber — Honorbrook website">'+
     '<input type="hidden" name="Form" value="Blog subscribe">'+
@@ -317,7 +317,7 @@
   }
   function consultPopup(){
     if(!due('hb_pop_consult')) return;
-    show('<div class="hb-sub-kicker">No cost to talk &middot; No obligation</div><h2 id="hbPopT">Not sure which plan fits? Talk to a licensed agent.</h2><p>Book a 15&ndash;30 minute review. We&rsquo;re independent and compare plans from the carriers we represent. There is no cost to talk with us.</p><p class="hb-pop-cta"><a class="btn-primary sans" href="'+CAL+'" target="_blank" rel="noopener">Book a call</a> <a class="hb-pop-call sans" href="tel:+13016158289">or call (301) 615-8289</a></p><p class="hb-pop-how sans"><a href="/schedule-an-appointment">See every way to book or shop</a></p><p class="hb-pop-fine">We do not offer every plan available in your area. For all Medicare options, visit Medicare.gov or call 1-800-MEDICARE.</p>','hb_pop_consult',7);
+    show('<div class="hb-sub-kicker">No cost to talk &middot; No obligation</div><h2 id="hbPopT">Not sure which plan fits? Talk to a licensed agent.</h2><p>Book a 30-minute phone call. No account needed. In the form, write your topic and state. For Medicare, a short Scope of Appointment form comes before the call. We&rsquo;re independent and compare plans from the carriers we represent. There is no cost to talk with us.</p><p class="hb-pop-cta"><a class="btn-primary sans" href="'+CAL+'" target="_blank" rel="noopener" data-hb-ev="book_any_click" data-hb-place="popup">Book a call</a> <a class="hb-pop-call sans" href="tel:+13016158289">or call (301) 615-8289</a></p><p class="hb-pop-how sans"><a href="/schedule-an-appointment">See every way to book or shop</a></p><p class="hb-pop-fine">We do not offer every plan available in your area. For all Medicare options, visit Medicare.gov or call 1-800-MEDICARE.</p>','hb_pop_consult',7);
   }
   function arm(){
     if(skip||!desktop) return;
@@ -380,16 +380,20 @@
     f._hbStarted=true;
     ev('form_start',{form:f.getAttribute('data-line')||f.getAttribute('data-event')||'form'});
   },true);
+  /* Dec 4 2026: booking is on the Google appointment page; topic from the button, else the page's line */
+  var BK=/calendar\.google\.com\/calendar\/appointments/;
+  function topic(el){ if(el.hasAttribute('data-hb-wealth')) return 'annuity'; var e=(el.getAttribute('data-hb-ev')||'').match(/^book_([a-z]+)_click$/); return (e&&e[1]!=='any')?e[1]:(document.body.getAttribute('data-line')||''); }
   function place(el){ return el.closest('.sticky-call')?'bottom bar':el.closest('.hero-ctas,.hb-hero-alt,.hb-callback-m')?'hero':el.closest('nav.menu')?'menu':el.closest('header')?'header':el.closest('footer')?'footer':el.closest('.hb-next')?'post next step':el.closest('#hb-chat')?'chat':'page'; }
   document.addEventListener('click',function(e){
     var el=e.target&&e.target.closest?e.target.closest('a[href]'):null;
     if(!el) return;
     var h=el.getAttribute('href')||'';
-    if(el.hasAttribute('data-hb-wealth')){ ev('book_wealth_click',{place:el.getAttribute('data-hb-wealth')||place(el)}); }
+    if(el.hasAttribute('data-hb-wealth')){ ev('book_wealth_click',{place:el.getAttribute('data-hb-wealth')||place(el),topic:'annuity'}); }
     if(el.hasAttribute('data-hb-ev')){ ev(el.getAttribute('data-hb-ev'),{place:el.getAttribute('data-hb-place')||place(el)}); }
     if(/^tel:/i.test(h)){ ev('phone_click',{place:place(el)}); }
     else if(/^sms:/i.test(h)){ ev('text_click',{place:place(el)}); }
-    else if(/^\/schedule-an-appointment(\.html)?([?#]|$)/.test(h)||/planenroll\.com/.test(h)){ ev('schedule_click',{place:place(el),to:/planenroll\.com/.test(h)?'booking site':'scheduling page'}); }
+    else if(/^\/schedule-an-appointment(\.html)?([?#]|$)/.test(h)||BK.test(h)){ ev('schedule_click',{place:place(el),to:BK.test(h)?'booking page':'scheduling page',topic:topic(el)}); }
+    else if(/planenroll\.com/.test(h)){ ev('shop_click',{place:place(el),to:'planenroll'}); }
   },true);
 })();
 
@@ -398,7 +402,7 @@
   if(!/^\/thank-you-life/.test(location.pathname)) return;
   function go(){
     var t=(location.search.match(/[?&]t=([a-z_]+)/)||[])[1]||'', m=document.getElementById('hbMeet'), l=document.getElementById('hbReady');
-    if(t==='annuity'){ if(m){ m.textContent='Wealth'; } [].forEach.call(document.querySelectorAll('a[href*="planenroll.com"]'),function(a){ a.href='https://www.planenroll.com/schedule-appointment?purl=Luay-Sadqi#preferMeet'; a.setAttribute('data-hb-wealth','thank-you'); if(/^Schedule/.test(a.textContent)){ a.textContent=/time/.test(a.textContent)?'Book Wealth':'Book a Wealth appointment'; } }); }
+    if(t==='annuity'){ if(m){ m.textContent='annuities'; } [].forEach.call(document.querySelectorAll('a[href*="calendar.google.com/calendar/appointments"]'),function(a){ a.setAttribute('data-hb-wealth','thank-you'); }); }
     if(l&&t){ var hit=l.querySelector('[data-t="'+t+'"]'); if(hit){ [].forEach.call(l.children,function(li){ if(li!==hit){ li.hidden=true; } }); } }
     if(t){ document.body.setAttribute('data-line',t); }
   }

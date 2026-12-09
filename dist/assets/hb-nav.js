@@ -1,11 +1,11 @@
 /* Honorbrook Onyx: phone and tablet menu. The button is in the page HTML; this opens the panel,
    turns the dropdown groups into tap-to-expand sections and adds the two contact buttons. */
-/* Count every click that opens the PlanEnroll booking page, by page and by where the button sits, and every tap on the text number. */
+/* Count every click that opens the booking page (Google appointment page since Dec 4 2026), by page and by where the button sits. */
 document.addEventListener('click', function (e) {
   if (!e.target || !e.target.closest || typeof window.gtag !== 'function') return;
   /* text_click is counted in assets/chat.js (with transport_type beacon), so it is not sent twice */
   if (e.target.closest('a[href^="sms:"]')) return;
-  var a = e.target.closest('a[href*="planenroll.com"]');
+  var a = e.target.closest('a[href*="calendar.google.com/calendar/appointments"]');
   if (!a) return;
   var place = a.closest('.hb-next') ? 'post next step' : a.closest('.hb-life') ? 'life block' : a.closest('.hb-book') ? 'product block' : a.closest('.cta-strip') ? 'page strip' : a.closest('.band') ? 'bottom band' : a.closest('.sticky-call') ? 'bottom bar' : a.closest('nav.menu') ? 'menu' : a.closest('header') ? 'header' :
     a.closest('.page-hero,.hx') ? 'hero' : a.closest('#funnel') ? 'funnel' : 'page';
@@ -50,7 +50,7 @@ document.addEventListener('click', function (e) {
   var cta = document.createElement('div');
   cta.className = 'hb-menu-cta';
   cta.innerHTML =
-    '<a class="hb-mc-book" href="https://www.planenroll.com/schedule-appointment?purl=Luay-Sadqi#preferMeet" target="_blank" rel="noopener">Schedule an appointment</a>' +
+    '<a class="hb-mc-book" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ29x7XnWsKaAIxIOeIfgoXQUJIy2-RNRZSWgwXnIGTAfv6HQAWsa5wXqVT2eRRpQPW-7-3SJRWP" target="_blank" rel="noopener">Schedule an appointment</a>' +
     '<a class="hb-mc-call" href="tel:+13016158289">Call</a>' +
     '<a class="hb-mc-how" href="/schedule-an-appointment">How to book or shop</a>';
   nav.appendChild(cta);

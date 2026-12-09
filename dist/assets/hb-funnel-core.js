@@ -13,12 +13,13 @@
   /* Online enrollment links, one per product id. PASTE YOUR PLAN-ENROLL URLS HERE; a product with '' shows no enroll button. */
   var PE = 'https://www.planenroll.com/?purl=Luay-Sadqi';
   H.ENROLL = { advantage: PE, medigap: PE, partd: PE };
-  /* life, final expense, annuity, mortgage protection and the add-on health lines are booked through the same PlanEnroll page */
-  H.BOOK = { life: PE, final: PE, annuity: PE, mortgage: PE, dvh: PE, hospital: PE, cancer: PE };
+  /* life, final expense, annuity, mortgage protection and the add-on health lines book a time on Luay's Google booking page (no account; Dec 4 2026) */
+  var BK = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ29x7XnWsKaAIxIOeIfgoXQUJIy2-RNRZSWgwXnIGTAfv6HQAWsa5wXqVT2eRRpQPW-7-3SJRWP';
+  H.BOOK = { life: BK, final: BK, annuity: BK, mortgage: BK, dvh: BK, hospital: BK, cancer: BK };
   /* server function that writes the lead into IntegrityCONNECT (see netlify/functions/lead.js) */
   H.CRM = '/.netlify/functions/lead';
   H.CONSENT = "By submitting, I authorize Honorbrook Insurance to contact me by phone or text (including automated means) about insurance. Consent isn't a condition of purchase; reply STOP to opt out. See our <a href='/privacy-policy' target='_blank' rel='noopener'>Privacy Policy</a>.";
-  H.FINE = "Free to you. We do not offer every plan available in your area; contact Medicare.gov or 1-800-MEDICARE for all of your options. Honorbrook Insurance is not connected with or endorsed by the U.S. government or the federal Medicare program.";
+  H.FINE = "No fee to you. We do not offer every plan available in your area; contact Medicare.gov or 1-800-MEDICARE for all of your options. Honorbrook Insurance is not connected with or endorsed by the U.S. government or the federal Medicare program.";
 
   var ico = function (d) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; };
   H.icon = {
@@ -233,11 +234,14 @@
   };
   H.esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
 
-  /* Which meeting type to pick on PlanEnroll (it offers Annuities, Health or Life), so the booking lands on the right line in IntegrityCONNECT. */
-  H.MEET = { life: 'Life', final: 'Life', mortgage: 'Life', annuity: 'Annuities' };
-  H.meetType = function (ids) { var id = (ids || [])[0]; return H.MEET[id] || 'Health'; };
+  /* The topic to write in the booking form's "Topic and state" field (Dec 4 2026; booking is on the Google page). */
+  H.MEET = { life: 'life insurance', final: 'life insurance', mortgage: 'life insurance', annuity: 'annuities' };
+  H.meetType = function (ids) { var id = (ids || [])[0]; return H.MEET[id] || 'Medicare or health insurance'; };
   H.meetHint = function (ids) {
-    return 'When PlanEnroll asks what type of meeting you would like, choose ' + H.meetType(ids) + '. The first open time is at least 24 hours ahead. To talk sooner, call us.';
+    var t = H.meetType(ids);
+    return 'Pick a time that works. No account needed. In the form, write your topic (' + t + ') and your state.' +
+      (/Medicare/.test(t) ? ' For Medicare, a short Scope of Appointment form comes before the call.' : '') +
+      ' The first open time is at least 2 days ahead. To talk sooner, call us.';
   };
 
   /* confirmation links: the page for what they chose, plus an enroll button when a link is set */
@@ -301,7 +305,7 @@
       '<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">' +
       '<label class="hbf-consent"><input type="checkbox" name="consent"><span>' + H.CONSENT + '</span></label>' +
       '<p class="hbf-err" role="alert" aria-live="polite"></p>' +
-      '<button class="hbf-submit" type="submit"><span>' + (btnLabel || 'Get my free review') + '</span>' + H.icon.arrow + '</button>' +
+      '<button class="hbf-submit" type="submit"><span>' + (btnLabel || 'Get my review') + '</span>' + H.icon.arrow + '</button>' +
       '<p class="hbf-fine">' + H.FINE + '</p>' +
       '</form>';
   };

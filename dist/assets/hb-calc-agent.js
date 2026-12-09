@@ -1,11 +1,11 @@
 /* Honorbrook calculators: "Have an agent check this" under a result (Dec 3, 2026; built by scripts/onyx/annuity_funnel.py).
-   Retirement calculator: "Book a Wealth appointment" first, then the agent-check form link.
+   Retirement calculator: "Book an annuity appointment" first, then the agent-check form link.
    The calculator still saves and sends nothing by itself. Only when the visitor clicks the button are the numbers copied into
    the quote form as a hidden "Calculator numbers" field; the form then says so, with a "Leave them out" button. */
 (function(){
-  var BOOK='https://www.planenroll.com/?purl=Luay-Sadqi';
-  /* retirement calculator: the Wealth booking comes first (owner, Dec 3 2026); it books into IntegrityCONNECT, the visitor picks Wealth */
-  var WEALTH='https://www.planenroll.com/schedule-appointment?purl=Luay-Sadqi#preferMeet';
+  var BOOK='https://calendar.google.com/calendar/appointments/schedules/AcZssZ29x7XnWsKaAIxIOeIfgoXQUJIy2-RNRZSWgwXnIGTAfv6HQAWsa5wXqVT2eRRpQPW-7-3SJRWP';
+  /* retirement calculator: the annuity booking comes first (owner, Dec 3 2026); Luay's Google booking page, no account (Dec 4 2026) */
+  var WEALTH=BOOK;
   function txt(el){ return ((el&&el.textContent)||'').replace(/\s+/g,' ').trim(); }
   function summary(f){
     var out=[];
@@ -29,8 +29,8 @@
       var a=document.createElement('a'); a.className='btn-primary sans calc-agent'; a.href='#quote'; a.textContent='Have an agent check this';
       if(f.getAttribute('data-calc')==='retire'){
         a.textContent='Prefer a call back? Have an agent check this';
-        var w=document.createElement('a'); w.className='btn-primary sans calc-agent-wealth'; w.href=WEALTH; w.target='_blank'; w.rel='noopener'; w.setAttribute('data-hb-wealth','calculator result'); w.textContent='Book a Wealth appointment';
-        var wn=document.createElement('p'); wn.className='hb-calc-note calc-wealth-note'; wn.textContent='On PlanEnroll, choose Wealth. It asks you to sign in or make a profile first, then you pick a time.';
+        var w=document.createElement('a'); w.className='btn-primary sans calc-agent-wealth'; w.href=WEALTH; w.target='_blank'; w.rel='noopener'; w.setAttribute('data-hb-wealth','calculator result'); w.textContent='Book an annuity appointment';
+        var wn=document.createElement('p'); wn.className='hb-calc-note calc-wealth-note'; wn.textContent='Pick a time that works. No account needed. In the form, write your topic (annuities) and your state.';
         act.insertBefore(a,act.firstChild); act.insertBefore(wn,act.firstChild); act.insertBefore(w,act.firstChild);
         return;
       }

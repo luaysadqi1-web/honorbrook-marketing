@@ -11,7 +11,7 @@
     AL:['Alabama','alabama',[[350,369]]],GA:['Georgia','georgia',[[300,319],[398,399]]],IN:['Indiana','indiana',[[460,479]]],LA:['Louisiana','louisiana',[[700,714]]],MD:['Maryland','maryland',[[206,219]]],MI:['Michigan','michigan',[[480,499]]],NC:['North Carolina','north-carolina',[[270,289]]],SC:['South Carolina','south-carolina',[[290,299]]],TX:['Texas','texas',[[750,799],[885,885]]],VA:['Virginia','virginia',[[201,201],[220,246]]],WV:['West Virginia','west-virginia',[[247,268]]]};
   function newStateByZip(z) { var p = parseInt(z.slice(0, 3), 10); for (var k in NEWST) { var r = NEWST[k][2]; for (var i = 0; i < r.length; i++) { if (p >= r[i][0] && p <= r[i][1]) return NEWST[k]; } } return null; }
   function newStateByQuery(q) { var n = norm(q), up = q.trim().toUpperCase(), five = {DC:1,FL:1}; if (n === 'washington dc' || n === 'dc' || n === 'washington, dc') return NEWST.DC; for (var k in five) { if (k === up || norm(NEWST[k][0]) === n) return NEWST[k]; } return null; }
-  function newStateMsg(s) { return '<p class="fd-yes">Yes, we are licensed in ' + (s[0] === 'District of Columbia' ? 'the ' : '') + esc(s[0]) + ' and can help by phone or video, free to you. <a href="tel:+13016158289">Call (301) 615-8289</a> or <a href="/#contact">request a callback</a>.</p><ul class="fd-list"><li><a href="/' + s[1] + '-medicare-insurance"><strong>' + esc(s[0]) + '</strong> Medicare and insurance help</a></li></ul>'; }
+  function newStateMsg(s) { return '<p class="fd-yes">Yes, we are licensed in ' + (s[0] === 'District of Columbia' ? 'the ' : '') + esc(s[0]) + ' and can help by phone or video, at no fee to you. <a href="tel:+13016158289">Call (301) 615-8289</a> or <a href="/#contact">request a callback</a>.</p><ul class="fd-list"><li><a href="/' + s[1] + '-medicare-insurance"><strong>' + esc(s[0]) + '</strong> Medicare and insurance help</a></li></ul>'; }
 
   function load() {
     if (INDEX) return Promise.resolve(INDEX);
@@ -45,7 +45,7 @@
     q = q.trim();
     var out = { html: '', type: 'none' };
     if (!q) return { html: '<p class="fd-hint">Type a ZIP code, city, county or state.</p>', type: 'empty' };
-    var cta = '<p class="fd-yes">Yes, we can help here. We work by phone or video, free to you. <a href="tel:+13016158289">Call (301) 615-8289</a> or <a href="/#contact">request a callback</a>.</p>';
+    var cta = '<p class="fd-yes">Yes, we can help here. We work by phone or video, at no fee to you. <a href="tel:+13016158289">Call (301) 615-8289</a> or <a href="/#contact">request a callback</a>.</p>';
     if (/^\d{5}$/.test(q)) {
       var ci = INDEX.z[q];
       if (ci === undefined) { var nz = newStateByZip(q); if (nz) return { html: newStateMsg(nz), type: 'zip-new' }; }

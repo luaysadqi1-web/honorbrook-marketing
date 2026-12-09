@@ -44,13 +44,13 @@
     root.querySelector('#fxsk').onclick = function () { S.skipped = true; contact(); };
   }
   function contact() {
-    root.innerHTML = phase(2) + '<div class="fx-top"><button class="fx-back">' + HB.icon.back + 'Back</button></div><h2>Where should we reach you?</h2><p class="fx-sub">A licensed Honorbrook agent will call within one business day. We do not sell your data.</p>' + HB.contactHTML('Send my request');
+    root.innerHTML = phase(2) + '<div class="fx-top"><button class="fx-back">' + HB.icon.back + 'Back</button></div><h2>Where should we reach you?</h2><p class="fx-sub">A licensed Honorbrook agent aims to call within one business day. We do not sell your data.</p>' + HB.contactHTML('Send my request');
     root.querySelector('.fx-back').onclick = function () { if (S.skipped || S.queue[0] === 'general') { S.skipped = false; stage(); } else { S.cur = S.queue.length - 1; var c = cp(); HB.back(c.p, c.a); ask(); } };
     HB.bindContact(root.querySelector('form'), function () { return { products: S.queue, answers: S.ans, source: 'homepage-funnel' }; }, done);
     scroll();
   }
   function done() {
-    root.innerHTML = '<div class="fx-done"><div class="fx-big" id="fxchk">' + HB.icon.check + '</div><h2>Thank you. We have your request.</h2><p>A licensed Honorbrook agent will call you within one business day. Want to get started now? Schedule your appointment online, or call us.</p><a class="fx-callbig" href="https://www.planenroll.com/?purl=Luay-Sadqi" target="_blank" rel="noopener">Schedule an appointment</a><p class="fx-meet">' + HB.esc(HB.meetHint(S.queue)) + '</p><a class="fx-how" href="/schedule-an-appointment">How scheduling works</a><br><a class="fx-callbig" href="tel:' + HB.TEL + '">' + HB.icon.phone + HB.PHONE + '</a>' + (S.queue[0] === 'general' ? '' : '<p class="fx-more">While you wait, here is more about what you chose:</p>' + HB.doneLinks(S.queue, S.ans)) + '</div>';
+    root.innerHTML = '<div class="fx-done"><div class="fx-big" id="fxchk">' + HB.icon.check + '</div><h2>Thank you. We have your request.</h2><p>A licensed Honorbrook agent aims to call you within one business day. Want to get started now? Pick a time online, no account needed, or call us.</p><a class="fx-callbig" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ29x7XnWsKaAIxIOeIfgoXQUJIy2-RNRZSWgwXnIGTAfv6HQAWsa5wXqVT2eRRpQPW-7-3SJRWP" target="_blank" rel="noopener" data-hb-ev="book_any_click" data-hb-place="funnel done">Pick a time</a><p class="fx-meet">' + HB.esc(HB.meetHint(S.queue)) + '</p><a class="fx-how" href="/schedule-an-appointment">Every way to book</a><br><a class="fx-callbig" href="tel:' + HB.TEL + '">' + HB.icon.phone + HB.PHONE + '</a>' + (S.queue[0] === 'general' ? '' : '<p class="fx-more">While you wait, here is more about what you chose:</p>' + HB.doneLinks(S.queue, S.ans)) + '</div>';
     scroll(); burst(document.getElementById('fxchk'));
   }
   function burst(host) {

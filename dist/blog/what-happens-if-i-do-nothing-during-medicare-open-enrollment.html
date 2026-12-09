@@ -34,7 +34,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;family=Cinzel:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="/assets/style.css?v=b797a199">
+<link rel="stylesheet" href="/assets/style.css?v=f4e5f12f">
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -202,7 +202,7 @@
 
 <div class="aep-banner sans" id="aepBanner">
   <strong>Medicare Annual Enrollment runs Oct 15 – Dec 7.</strong>
-  <span id="aepMsg"></span> <a href="/#contact">Get on our priority review list →</a>
+  <span id="aepMsg"></span> <a href="/#contact">Ask for a plan review →</a>
 </div>
 
 <section class="page-hero" id="maincontent" role="main">
@@ -305,7 +305,7 @@
   <div class="hb-book hb-next">
       <h3>Next step: ask for a Medicare review</h3>
       <p>The button opens a short form. Send it and a licensed agent will call you back. To talk sooner, call <a href="tel:+13016158289">(301) 615-8289</a> or text <a href="sms:+15713540146">(571) 354-0146</a>.</p>
-      <div class="hb-book-cta sans"><a class="btn-primary" href="/medicare-advantage#quote">Ask about Medicare options</a><a class="hb-book-how" href="/medicare-advantage">How Medicare Advantage works, and what to have ready</a><a class="hb-book-how" href="https://www.planenroll.com/schedule-appointment?purl=Luay-Sadqi#preferMeet" target="_blank" rel="noopener">Or schedule a time</a></div>
+      <div class="hb-book-cta sans"><a class="btn-primary" href="/medicare-advantage#quote">Ask about Medicare options</a><a class="hb-book-how" href="/medicare-advantage">How Medicare Advantage works, and what to have ready</a><a class="hb-book-how" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ29x7XnWsKaAIxIOeIfgoXQUJIy2-RNRZSWgwXnIGTAfv6HQAWsa5wXqVT2eRRpQPW-7-3SJRWP" target="_blank" rel="noopener">Or schedule a time</a></div>
     </div>
   </div>
 </article>
@@ -324,10 +324,10 @@
 <div class="band">
   <div class="wrap">
     <h2>One honest call can make all the difference.</h2>
-    <p>Free consultation · No obligation · No pressure</p>
+    <p>No fee · No obligation · No pressure</p>
     <a class="phone" href="tel:+13016158289">(301) 615-8289</a>
     <a class="band-text sans" href="sms:+15713540146">or text (571) 354-0146</a>
-    <div class="band-book sans"><a href="https://www.planenroll.com/schedule-appointment?purl=Luay-Sadqi#preferMeet" target="_blank" rel="noopener">Schedule an appointment</a></div>
+    <div class="band-book sans"><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ29x7XnWsKaAIxIOeIfgoXQUJIy2-RNRZSWgwXnIGTAfv6HQAWsa5wXqVT2eRRpQPW-7-3SJRWP" target="_blank" rel="noopener">Schedule an appointment</a></div>
   </div>
 </div>
 
@@ -417,8 +417,8 @@
 </footer>
 
 
-<div class="sticky-call sans">
-  <a href="tel:+13016158289">Call</a><a class="tx" href="sms:+15713540146">Text</a><a class="bk" href="https://www.planenroll.com/schedule-appointment?purl=Luay-Sadqi#preferMeet" target="_blank" rel="noopener">Schedule a time</a>
+<div class="sticky-call sans hb-bk1">
+  <a class="bk" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ29x7XnWsKaAIxIOeIfgoXQUJIy2-RNRZSWgwXnIGTAfv6HQAWsa5wXqVT2eRRpQPW-7-3SJRWP" target="_blank" rel="noopener" data-hb-ev="book_any_click" data-hb-place="bottom bar">Book a time</a><a href="tel:+13016158289">Call</a><a class="tx" href="sms:+15713540146">Text</a>
 </div>
 
 <script>
@@ -430,14 +430,14 @@
       m=+p.find(x=>x.type==='month').value; d=+p.find(x=>x.type==='day').value;}
     catch(e){const n=new Date(); m=n.getMonth()+1; d=n.getDate();}
     const open=(m===10&&d>=15)||m===11||(m===12&&d<=7);   // Oct 15 to Dec 7, Eastern, both days included
-    if(open){msg.textContent=' Enrollment is open now. Changes take effect January 1.';}
+    if(open){msg.textContent=' Plan changes made in this period take effect January 1.';}
     else{const b=document.getElementById('aepBanner'); if(b) b.innerHTML='<strong>Medicare questions?</strong> Call <a href="tel:+13016158289">(301) 615-8289</a> or text <a href="sms:+15713540146">(571) 354-0146</a>.';}
   })();
 </script>
 
-<script src="/assets/chat.js?v=3ac64f5d" defer></script>
-<script src="/assets/find.js?v=8792cef3" defer></script>
+<script src="/assets/chat.js?v=e6f032ba" defer></script>
+<script src="/assets/find.js?v=ee01d723" defer></script>
 
-<script src="/assets/hb-nav.js?v=a871653c" defer></script>
+<script src="/assets/hb-nav.js?v=49cd8489" defer></script>
 </body>
 </html>

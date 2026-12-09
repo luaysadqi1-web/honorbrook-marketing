@@ -12,6 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import css_scan, palette, theme_css, footprint, assets, home, phone, life, merge_pr3, claims, seo, newpages, lifeleads, videos
 import datetime, filecmp
 import annuity_funnel, annuity_states, geo, howtobook
+import booking
 
 ROOT = assets.ROOT
 SITE = os.path.join(ROOT, 'site')
@@ -469,6 +470,7 @@ def main():
     lfun['how to book'] = howtobook.apply(OUT)   # /schedule-an-appointment as the how-to-book guide, menu and footer links, booking links by product (Dec 3; scripts/onyx/howtobook.py)
     lfun['tech'] = seo.tech(OUT)   # last pass: one schema entity, dead YouTube link out, fonts by <link>, hashed asset versions, robots/og hygiene, license block (Nov 27, growth plan 7/10/18/20)
     lfun['geo'] = geo.apply(OUT)   # one agency and person entity, about facts, llms.txt (Dec 3 GEO audit; scripts/onyx/geo.py)
+    lfun['booking'] = booking.apply(OUT)   # last: book on the Google page with no login, booking first, thank-you pages (Dec 4; scripts/onyx/booking.py)
     bad = claims.guard(OUT)
     if bad: sys.exit('OLD CLAIM WORDING AFTER LIFE PATCHES IN: ' + ', '.join(bad[:10]))
     live = os.path.join(ROOT, 'dist')
