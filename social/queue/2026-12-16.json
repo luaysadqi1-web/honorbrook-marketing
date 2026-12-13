@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-16",
+  "generated": "2026-12-13T06:23:11",
+  "source": "weekly-generator",
+  "items": [
+    {
+      "id": "a79766a87d",
+      "platform": "gbp",
+      "pillar": "aca-under65",
+      "text": "Missed the Dec 15 Marketplace date? On HealthCare.gov you can still enroll through Jan 15, with coverage generally starting Feb 1. State-run exchanges, such as Virginia's, Maryland's and Georgia Access, may set their own dates, so check yours. Bring your 2027 income estimate and your doctor and prescription list, and we will compare plans with you. Licensed in 11 states. Call (571) 354-0146.",
+      "note": "",
+      "status": "pending",
+      "post_id": null,
+      "blocks": [],
+      "cta": "CALL",
+      "image": "../social-assets/infographics/marketplace-jan-15-bc69d5d3.png",
+      "image_url": "https://honorbrook-insurance.com/assets/infographics/marketplace-jan-15-bc69d5d3.png",
+      "image_alt": "Honorbrook Insurance graphic. Enroll by Jan 15. HealthCare.gov window runs through Jan 15; Coverage generally starts Feb 1; State-run exchanges may differ; Bring your income estimate and drug list."
+    }
+  ]
+}
