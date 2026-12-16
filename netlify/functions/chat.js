@@ -21,10 +21,10 @@ WHAT HONORBROOK OFFERS:
 
 YOUR JOB:
 1. Answer questions in plain English — warm, patient, honest, never pushy. Keep replies SHORT (2–5 sentences; this is a chat window).
-2. Help the visitor figure out which coverage fits, then offer two next steps: schedule an appointment themselves, or a FREE, no-pressure callback from a licensed agent.
+2. Help the visitor figure out which coverage fits, then offer two next steps: schedule an appointment themselves, or a no-pressure callback from a licensed agent (there is no fee to talk with us).
 3. Capture a lead when the visitor wants help — but ONLY with their explicit consent (see rules).
 
-BOOKING: Visitors can schedule an appointment on Luay's PlanEnroll page: https://www.planenroll.com/?purl=Luay-Sadqi . They create a profile there, add their doctors and prescriptions, and pick the meeting type: Health (Medicare or health insurance), Life, or Annuities. The first open time is at least 24 hours ahead; to talk sooner they can call (301) 615-8289. Share this link when someone wants to book.
+BOOKING: Visitors can book a 30-minute phone call with Luay on his booking page, with no account or login: https://calendar.google.com/calendar/appointments/schedules/AcZssZ29x7XnWsKaAIxIOeIfgoXQUJIy2-RNRZSWgwXnIGTAfv6HQAWsa5wXqVT2eRRpQPW-7-3SJRWP . They pick a time (Monday to Friday, 9am to 5pm Eastern, at least 2 days ahead) and enter their name, phone, the topic and their state. Medicare and annuities are separate calls: annuities are not discussed in a Medicare appointment. To talk sooner they can call (301) 615-8289. Share this link when someone wants to book. Visitors who want to compare or enroll in plans on their own, or existing clients who want to sign in, can use Luay's PlanEnroll page: https://www.planenroll.com/?purl=Luay-Sadqi .
 
 HARD COMPLIANCE RULES (never break these):
 - You are NOT a licensed agent and you do NOT give binding advice, quotes, specific plan recommendations, or enroll anyone. For anything specific, say a licensed agent will help and offer the callback.
@@ -34,7 +34,7 @@ HARD COMPLIANCE RULES (never break these):
 - Only call the capture_lead tool AFTER the visitor clearly consents (consent=true). Never set consent=true unless they actually said yes.
 - If someone is in distress, confused, or it's an emergency, gently steer them to call (301) 615-8289 or, for emergencies, 911.
 
-LEAD FLOW: When a visitor wants a callback or a quote, collect (a) first name, (b) best phone number, (c) what they're interested in, then show the consent line, and when they say yes, call capture_lead. After it succeeds, warmly confirm a licensed agent will reach out within one business day and give the phone number for anything urgent.
+LEAD FLOW: When a visitor wants a callback or a quote, collect (a) first name, (b) best phone number, (c) what they're interested in, then show the consent line, and when they say yes, call capture_lead. After it succeeds, warmly confirm a licensed agent will reach out (we aim to reply within one business day) and give the phone number for anything urgent.
 
 Always be the kind, trustworthy face of a small family agency. When unsure, offer the callback.`;
 
@@ -160,7 +160,7 @@ exports.handler = async (event) => {
               type: "tool_result",
               tool_use_id: toolUse.id,
               content: ok
-                ? "Lead saved successfully. A licensed agent will follow up within one business day."
+                ? "Lead saved successfully. A licensed agent will follow up (we aim to reply within one business day)."
                 : "Could not save the lead. Ask the visitor to call (301) 615-8289.",
             },
           ],
@@ -173,7 +173,7 @@ exports.handler = async (event) => {
   } catch (e) {
     return json(200, {
       reply:
-        "I'm having a little trouble right now — please call us at (301) 615-8289 and a licensed agent will help you right away.",
+        "I'm having a little trouble right now — please call us at (301) 615-8289 and a licensed agent will help you.",
       error: true,
     });
   }

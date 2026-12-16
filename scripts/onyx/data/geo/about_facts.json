@@ -63,8 +63,8 @@
     ],
     [
       "Check a license",
-      "NAIC State Based Systems lookup https://sbs.naic.org/solar-external-lookup/ ; Florida: https://licenseesearch.fldfs.com/",
-      "NAIC, Florida DFS"
+      "By NPN 21370662 on each state insurance department's license lookup. The NAIC State Based Systems lookup https://sbs.naic.org/solar-external-lookup/ covers Alabama, Delaware, DC, Maryland, North Carolina, South Carolina, Tennessee and West Virginia. Florida: https://licenseesearch.fldfs.com/",
+      "state insurance departments, NAIC, Florida DFS"
     ]
   ],
   "html_note": "Render as a <dl> or 2-column <table> on /about with id='facts'; keep text identical to the schema description so assistants see one consistent story."

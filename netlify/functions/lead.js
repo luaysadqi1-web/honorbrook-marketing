@@ -62,7 +62,7 @@ exports.handler = async (event) => {
       if (t.ok) break;
       authTried.push({ form: a, status: t.status, detail: (await t.text().catch(() => "")).replace(/"traceId"[^,}]*/, "").slice(0, 120) });
     }
-    if (!t.ok) return reply(502, { ok: false, error: "auth failed", authTried, idLen: id.length, secretLen: secret.length }, origin);
+    if (!t.ok) { console.error("lead: auth failed", JSON.stringify(authTried)); return reply(502, { ok: false, error: "auth failed" }, origin); }
     const token = (await t.json()).access_token;
     const base = { agentNpn: lead.agentNpn, firstName, lastName, notes, phones: lead.phones };
     if (lead.emails) base.emails = lead.emails;
@@ -81,7 +81,7 @@ exports.handler = async (event) => {
       tried.push({ variant: i, status: r.status, detail: body.slice(0, 300) });
       if (r.status === 401 || r.status === 403) break;
     }
-    return reply(502, { ok: false, error: "lead not created", tried }, origin);
+    console.error("lead: not created", JSON.stringify(tried)); return reply(502, { ok: false, error: "lead not created" }, origin);
   } catch (e) {
     return reply(502, { ok: false, error: "integrity unreachable" }, origin);
   }

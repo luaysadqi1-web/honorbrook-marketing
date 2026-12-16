@@ -397,7 +397,7 @@
   },true);
 })();
 
-/* ---- /thank-you-life: show the meeting type and the "have this ready" line for the form that was sent ---- */
+/* ---- /thank-you-life: show the topic and the "have this ready" line for the form that was sent ---- */
 (function(){
   if(!/^\/thank-you-life/.test(location.pathname)) return;
   function go(){

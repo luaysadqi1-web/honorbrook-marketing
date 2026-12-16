@@ -166,8 +166,17 @@
   }
  },
  "Pennsylvania": {
+  "free_look": {
+   "value": "Individual fixed dollar annuity contracts must carry a notice that the contractholder may return the contract within at least 10 days of its delivery and have the premium paid refunded. Individual variable annuity contracts also get at least 10 days, with the refund figured as the section sets out. Replacements: at least 45 days when the new contract is with the same insurer or insurer group, at least 20 days with another insurer.",
+   "citation": "Insurance Company Law of 1921, Section 410E (Act of May 17, 1921, P.L. 682, No. 284), as amended Dec. 18, 1996, P.L. 1003, No. 154",
+   "url": "https://www.legis.state.pa.us/WU01/LI/LI/US/PDF/1921/0/0284..PDF",
+   "evidence": "return the contract within at least ten (10) days of its delivery",
+   "verified": true,
+   "checked": "2026-12-09",
+   "note": "Read in the Pennsylvania General Assembly's consolidated text of the act (PDF pages 89 to 91) on 2026-12-09."
+  },
   "replacement_free_look": {
-   "value": "When an annuity or life policy replaces an existing one, the replacing insurer must give notice of a right to an unconditional refund of all premiums within 20 days of delivery. (Standard non-replacement free-look day count not verified from a primary source; omitted.)",
+   "value": "When an annuity or life policy replaces an existing one, the replacing insurer must give notice of a right to an unconditional refund of all premiums within 20 days of delivery. (General free look: see free_look, verified 2026-12-09.)",
    "citation": "31 Pa. Code \u00a7 81.6(d) (Replacement of Life Insurance and Annuities)",
    "url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/031/chapter81/s81.6.html",
    "evidence": "may be exercised within a period of 20 days commencing from the date of delivery",
@@ -287,6 +296,12 @@
    "evidence": "File a Complaint/Appeal - Delaware Department of Insurance",
    "verified": true,
    "checked": "2026-12-03"
+  },
+  "free_look_general": {
+   "value": "Not verified. No general (non-replacement) annuity free-look day count was found on a primary source.",
+   "checked": "2026-12-09",
+   "verified": false,
+   "note": "Checked 2026-12-09: 18 Del. C. ch. 29 (https://delcode.delaware.gov/title18/c029/index.html) has no free-look section; the Delaware Department of Insurance 'Annuities' page says the free look period should be prominently stated in the contract and names no day count. The state page therefore says the period is printed on the contract and gives only the verified 20-day replacement rule."
   }
  }
 }

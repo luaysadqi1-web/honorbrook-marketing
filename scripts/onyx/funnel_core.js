@@ -233,11 +233,41 @@
   };
   H.esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
 
-  /* Which meeting type to pick on PlanEnroll (it offers Annuities, Health or Life), so the booking lands on the right line in IntegrityCONNECT. */
-  H.MEET = { life: 'Life', final: 'Life', mortgage: 'Life', annuity: 'Annuities' };
-  H.meetType = function (ids) { var id = (ids || [])[0]; return H.MEET[id] || 'Health'; };
+  /* The topic to write in the booking form's "Topic and state" field (booking is on Luay's Google booking page; Dec 9 2026).
+     Every product id has a plain topic. The hint names every product chosen, not only the first. */
+  H.MEET = {
+    advantage: 'Medicare', medigap: 'Medicare', partd: 'Medicare',
+    dvh: 'dental, vision and hearing', health: 'health insurance', biz: 'small-business benefits',
+    life: 'life insurance', final: 'life insurance', mortgage: 'life insurance', annuity: 'annuities',
+    disability: 'disability insurance', ltc: 'long-term care', hospital: 'hospital indemnity',
+    cancer: 'cancer and critical illness', homecare: 'home care insurance', general: 'a coverage review'
+  };
+  H.meetTopics = function (ids) {
+    var out = [], seen = {}, i, t;
+    ids = ids || [];
+    for (i = 0; i < ids.length; i++) {
+      t = H.MEET[ids[i]];
+      if (t && !seen[t]) { seen[t] = 1; out.push(t); }
+    }
+    return out;
+  };
+  H.meetType = function (ids) {
+    var all = H.meetTopics(ids), t = [], i, more;
+    if (!all.length) return 'what you want to discuss';
+    /* Medicare and annuities go first, so they are always named when chosen (the hint talks about them) */
+    if (all.indexOf('Medicare') >= 0) t.push('Medicare');
+    if (all.indexOf('annuities') >= 0) t.push('annuities');
+    for (i = 0; i < all.length; i++) if (all[i] !== 'Medicare' && all[i] !== 'annuities') t.push(all[i]);
+    more = t.length > 3; t = t.slice(0, 3);
+    /* a topic with a comma in it ("dental, vision and hearing") needs a stronger separator */
+    return t.join(t.join('').indexOf(',') >= 0 ? '; ' : ', ') + (more ? ' and more' : '');
+  };
   H.meetHint = function (ids) {
-    return 'When PlanEnroll asks what type of meeting you would like, choose ' + H.meetType(ids) + '. The first open time is at least 24 hours ahead. To talk sooner, call us.';
+    var all = H.meetTopics(ids), med = all.indexOf('Medicare') >= 0, ann = all.indexOf('annuities') >= 0;
+    return 'Pick a time that works. No account needed. In the form, write your topic (' + H.meetType(ids) + ') and your state.' +
+      (med ? ' For Medicare, a short Scope of Appointment form comes before the call.' : '') +
+      (med && ann ? ' Medicare and annuities are separate calls.' : '') +
+      ' The first open time is at least 2 days ahead. To talk sooner, call us.';
   };
 
   /* confirmation links: the page for what they chose, plus an enroll button when a link is set */

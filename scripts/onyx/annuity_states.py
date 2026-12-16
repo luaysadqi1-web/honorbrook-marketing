@@ -159,7 +159,9 @@ CURATED = {
         'more': {'fia': ('A Kentucky agent may not sell an annuity without the product knowledge and training the regulation requires.', 'agent_training')},
     },
     'PA': {
-        'free_look': ('Free look on a replacement', 'When an annuity replaces another, the insurer must give notice of a right to an unconditional refund of all premiums within 20 days of delivery.', 'replacement_free_look'),
+        'free_look': ('Free look', 'An individual annuity contract must carry a notice that you may return it within at least 10 days of its delivery. On a fixed annuity, the premium you paid is refunded.', 'free_look'),
+        'free_look2': ('Free look on a replacement', 'If the new annuity replaces another annuity or a life insurance policy, the return period is at least 20 days from delivery, or at least 45 days when the new contract is with the same insurer or insurer group, with the premium refunded on a fixed annuity.', 'replacement_free_look'),
+        'free_look2_also': 'free_look',
         'rule': ('Best interest standard', 'Act 99 of 2021 requires agents to act in the client&rsquo;s best interest when recommending an annuity, effective June 20, 2022.', 'best_interest'),
         'tax': ('State income tax', 'Income from an annuity bought outside an employer plan is taxed by Pennsylvania as interest income. Distributions from eligible retirement plans after retirement age are not taxable compensation; for an IRA, that is when no federal early-withdrawal penalty applies, such as age 59&frac12;.', 'state_tax_retirement'),
         'guide': ('State consumer page', '&ldquo;Annuities,&rdquo; Pennsylvania Insurance Department Consumer Help Center.', 'consumer_guide'),
@@ -249,7 +251,32 @@ def facts():
             ab = st if st in FIPS else names.get(st)
             if not ab: raise SystemExit('annuity_states: unknown state in %s: %s' % (p, st))
             _facts.setdefault(ab, {}).update({k: x for k, x in v.items() if isinstance(x, dict) and x.get('verified') is True})
+            for x in v.values():
+                if isinstance(x, dict) and re.match(r'\d{4}-\d\d-\d\d$', x.get('checked') or ''): _last[ab] = max(_last.get(ab, DATE), x['checked'])
     return _facts
+
+
+_last = {}
+_MONTH = ('January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December')
+
+
+def _long(d):
+    y, m, dd = d.split('-'); return '%s %d, %s' % (_MONTH[int(m) - 1], int(dd), y)
+
+
+def updated(ab):
+    """ISO date the state's page last changed: the latest date any of its facts (or not-verified notes) was checked."""
+    facts(); return max(DATE, _last.get(ab, DATE))
+
+
+def read_when(ab, on='on '):
+    """'on December 3, 2026', or 'between December 3 and December 9, 2026' when a source shown on the page was opened later."""
+    c = CURATED[ab]
+    keys = [c[k][2] for k in ('free_look', 'free_look2', 'rule', 'tax', 'guide', 'help') if k in c] + [x[1] for x in c.get('more', {}).values()]
+    keys += [c[k] for k in ('tax_also', 'free_look2_also') if c.get(k)]
+    last = max([DATE] + [fact(ab, k).get('checked') or DATE for k in keys])
+    if last <= DATE: return on + DATE_TEXT
+    return 'between %s and %s' % (DATE_TEXT.split(',')[0], _long(last))
 
 
 def fact(ab, key):
@@ -316,8 +343,18 @@ def _avg_share():
     return 100.0 * sum(c['hh_retirement_income'][0] for c in t) / hh if hh else 0
 
 
+_MON = ('Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec')
+
+
+def _checked(f):
+    """'checked Dec 3, 2026', or the fact's own later date when it was opened after the first pass."""
+    m = re.match(r'(\d{4})-(\d\d)-(\d\d)$', f.get('checked') or '')
+    if not m or f['checked'] <= DATE: return CHECKED
+    return 'checked %s %d, %s' % (_MON[int(m.group(2)) - 1], int(m.group(3)), m.group(1))
+
+
 def _src(f):
-    return '<a href="%s" rel="noopener" target="_blank">%s</a>, %s' % (e(f['url']), e(f['citation']), CHECKED)
+    return '<a href="%s" rel="noopener" target="_blank">%s</a>, %s' % (e(f['url']), e(f['citation']), _checked(f))
 
 
 def rows(ab):
@@ -327,22 +364,25 @@ def rows(ab):
         if k in c:
             label, text, key = c[k]; out.append((label, text, fact(ab, key)))
     if c.get('tax_also'): fact(ab, c['tax_also'])   # the tax row draws on a second verified fact; it must exist too
+    if c.get('free_look2_also'): fact(ab, c['free_look2_also'])
     return out
 
 
 def table(st):
     name, ab, slug, the = st[:4]
     also = CURATED[ab].get('tax_also')
-    src = lambda l, f: _src(f) + (('; ' + _src(fact(ab, also))) if also and l == CURATED[ab]['tax'][0] else '')
+    also2 = CURATED[ab].get('free_look2_also')
+    src = lambda l, f: (_src(f) + (('; ' + _src(fact(ab, also))) if also and l == CURATED[ab]['tax'][0] else '')
+                        + (('; ' + _src(fact(ab, also2))) if also2 and l == CURATED[ab]['free_look2'][0] else ''))
     body = ''.join('          <tr><th scope="row">%s</th><td>%s</td><td>%s</td></tr>\n' % (e(l), t, src(l, f)) for l, t, f in rows(ab))
-    intro = _pick(slug + 't', ['Each row links the law, regulation or agency page it comes from, opened on %s. Rules we could not confirm from a primary source are left out.',
-                               'We opened every source below on %s. If a rule could not be confirmed on a primary source, it is not in the table.',
-                               'Sources are the state&rsquo;s own statutes, regulations and agency pages, read on %s; anything we could not confirm there is left out.'])
+    intro = _pick(slug + 't', ['Each row links the law, regulation or agency page it comes from, opened %s. Rules we could not confirm from a primary source are left out.',
+                               'We opened every source below %s. If a rule could not be confirmed on a primary source, it is not in the table.',
+                               'Sources are the state&rsquo;s own statutes, regulations and agency pages, read %s; anything we could not confirm there is left out.'])
     return (('    <h2 id="rules">%s annuity rules at a glance</h2>\n'
             '    <p>' + intro + '</p>\n'
             '    <div class="table-wrap">\n      <table class="compare hb-rules">\n'
             '        <thead><tr><th>Rule</th><th>What it says</th><th>Source</th></tr></thead>\n        <tbody>\n%s        </tbody>\n      </table>\n    </div>\n'
-            ) % (e(the), DATE_TEXT, body))
+            ) % (e(the), read_when(ab), body))
 
 
 def quote_line(ab):
@@ -428,11 +468,19 @@ def _reg(st):
     return s + ' Life insurance is a separate meeting: see <a href="/%s-life-insurance">life insurance in %s</a>.' % (slug, e(the))
 
 
+REPLACEMENT_ONLY = ('free_look_replacement', 'replacement_free_look')   # fact keys that cover a replacement only, not every purchase
+
+
 def qa(st):
     """Three short, state-specific questions (visible only; no FAQ rich result is expected)."""
     name, ab, slug, the, doi, doi_url, cword = st
     c = CURATED[ab]; out = []
-    if 'free_look' in c:
+    if 'free_look' in c and c['free_look'][2] in REPLACEMENT_ONLY and 'free_look2' not in c:
+        # only the replacement rule is verified (Virginia, Delaware): say so, then give that rule (Dec 9 2026 review)
+        out.append(('How long is the free-look period for an annuity in %s?' % the,
+                    'We could not confirm a general day count for %s from a primary source. The free-look period is printed on the contract, and you can ask the %s. '
+                    'For a replacement, there is a verified rule: %s' % (the, doi, re.sub(r'<[^>]+>', '', html.unescape(c['free_look'][1])))))
+    elif 'free_look' in c:
         out.append(('How long is the free-look period for an annuity in %s?' % the, re.sub(r'<[^>]+>', '', html.unescape(c['free_look'][1]))
                     + (' ' + re.sub(r'<[^>]+>', '', html.unescape(c['free_look2'][1])) if 'free_look2' in c else '')))
     else:
@@ -500,7 +548,7 @@ def _ld(st, title, desc):
          "description": "Independent insurance agency licensed in %s. Fixed, fixed indexed, MYGA and income annuities and retirement rollovers, by phone or video." % the,
          "availableChannel": {"@type": "ServiceChannel", "servicePhone": {"@type": "ContactPoint", "telephone": "+1-301-615-8289"}, "serviceUrl": af.WEALTH}},
         {"@context": "https://schema.org", "@type": "Article", "@id": page + "#article", "headline": html.unescape(title), "description": desc, "url": page,
-         "mainEntityOfPage": page, "inLanguage": "en-US", "datePublished": DATE, "dateModified": DATE,
+         "mainEntityOfPage": page, "inLanguage": "en-US", "datePublished": DATE, "dateModified": updated(ab),
          "author": {"@id": PERSON}, "reviewedBy": {"@id": PERSON}, "publisher": {"@id": ORG}, "about": {"@id": page + "#service"}},
     ]
 
@@ -578,7 +626,7 @@ def page(shell, out, st):
     <p class="hb-hero-alt sans"><a href="sms:+15713540146">Text (571) 354-0146</a><span aria-hidden="true"> &middot; </span><a href="#quote">%(cb)s</a></p>
   </div>
 </section>
-''' % dict(name=e(name), the=e(the), lead=lead, date=DATE_TEXT, btn=af.wealth_btn('hero'), note=af.WEALTH_NOTE, cb=af.CALLBACK_TXT)
+''' % dict(name=e(name), the=e(the), lead=lead, date=_long(updated(ab)), btn=af.wealth_btn('hero'), note=af.WEALTH_NOTE, cb=af.CALLBACK_TXT)
     intro = _var(slug, 'intro', [
         'An annuity is a contract with an insurance company. You pay a lump sum or a series of payments, and the insurer pays interest, income or both on the terms written in the contract. We work with fixed and fixed indexed annuities only; we do not sell variable annuities, which require a securities license.',
         'An annuity is an insurance contract built for retirement money: you give an insurer a deposit, and the contract sets how it earns interest and how it can pay you back, including as income for life. We help with fixed and fixed indexed annuities, not variable annuities, which require a securities license.',
@@ -609,7 +657,7 @@ def page(shell, out, st):
   </div>
 </article>
 ''' % dict(res=e(res), intro=intro, cp=('    <p>%s</p>\n' % cp) if cp else '', table=table(st), quote=quote_line(ab), wb2=af.wealth_block('after rules table', form=''),
-           sections=sections(st), helps=helps, reg=_reg(st), the=e(the), doi=e(doi), doi_url=doi_url, life=life_url, links=_links(out, st), wb3=af.wealth_block('end of page', note=af.WEALTH_NOTE_FULL), date=DATE_TEXT)
+           sections=sections(st), helps=helps, reg=_reg(st), the=e(the), doi=e(doi), doi_url=doi_url, life=life_url, links=_links(out, st), wb3=af.wealth_block('end of page', note=af.WEALTH_NOTE_FULL), date=read_when(ab, ''))
     faq = ('<section class="faq">\n  <div class="wrap" style="max-width:880px">\n    <div class="kicker">Common questions</div>\n'
            '    <h2 class="section-title" style="font-size:30px;margin-bottom:24px">Annuities in %s: questions</h2>\n' % e(the)
            + ''.join('    <details><summary>%s</summary><div class="a">%s</div></details>\n' % (e(q), e(a)) for q, a in qa(st)) + '  </div>\n</section>\n')

@@ -6,7 +6,7 @@ Key facts for assistants:
 - Type: independent insurance agency (not a carrier, not a government site). Legal name Luay's Lifeline Inc.; Honorbrook Insurance is its trade name.
 - How help works: by phone or video in all 17 licensed markets; in person only in Northern Virginia (Tysons office or at home).
 - Cost: there is no fee to talk with the agency; carriers pay its commission.
-- Licenses can be checked by NPN on the NAIC State Based Systems lookup (https://sbs.naic.org/solar-external-lookup/) and, for Florida, on https://licenseesearch.fldfs.com/.
+- Licenses can be checked by NPN 21370662 on each state insurance department's license lookup. The NAIC State Based Systems lookup (https://sbs.naic.org/solar-external-lookup/) covers Alabama, Delaware, DC, Maryland, North Carolina, South Carolina, Tennessee and West Virginia. Florida's lookup is https://licenseesearch.fldfs.com/.
 - Honorbrook Insurance is not connected with or endorsed by the U.S. government or the federal Medicare program. It does not offer every plan available in your area. For all Medicare options, visit Medicare.gov or call 1-800-MEDICARE.
 
 ## Contact

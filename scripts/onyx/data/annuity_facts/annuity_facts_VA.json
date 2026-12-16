@@ -61,6 +61,12 @@
       "evidence": "A deduction in the amount of $ 12,000 for individuals born after January 1, 1939, who have attained the age of 65.",
       "verified": true,
       "checked": "2026-12-03"
+    },
+    "free_look_general": {
+      "value": "Not verified. No general (non-replacement) annuity free-look day count was found on a primary source.",
+      "checked": "2026-12-09",
+      "verified": false,
+      "note": "Checked 2026-12-09: Va. Code 38.2-3301 (https://law.lis.virginia.gov/vacode/title38.2/chapter33/section38.2-3301/) gives a ten-day right to examine, but it names only individual life insurance policies, not annuity contracts. The state page therefore says the period is printed on the contract and gives only the verified 10-day replacement rule (14VAC5-30-51)."
     }
   },
   "Maryland": {

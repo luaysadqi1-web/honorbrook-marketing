@@ -127,6 +127,13 @@ TEXT = [
     ('book the same Wealth appointment on PlanEnroll as everyone else', 'book the same 30-minute phone call as everyone else (video can be arranged on the call)'),
     ('booked as a Wealth appointment on PlanEnroll.', 'booked on our booking page as phone calls, no account needed. Video can be arranged on the call.'),
     ('Book a Wealth appointment on PlanEnroll for a phone or video meeting', 'Book a phone call on our booking page, no account needed'),
+    # Dec 9 2026 review: the Google booking form has no meeting type; the visitor writes a topic
+    ('Schedule a time and choose Life as the meeting type. ', 'Book a 30-minute phone call and write life insurance as your topic. '),
+    ('Schedule a time and choose Annuities as the meeting type. ', 'Book a 30-minute phone call and write annuities as your topic. '),
+    ('</a> and choose Life as the meeting type, or call ', '</a> and write life insurance as your topic, or call '),
+    ('</a> and choose Annuities as the meeting type, or call ', '</a> and write annuities as your topic, or call '),
+    ('<a class="rel-card" href="/schedule-an-appointment"><h3>How scheduling works</h3><p>What happens when you book, step by step.</p></a>',
+     '<a class="rel-card" href="/schedule-an-appointment"><h3>How to book</h3><p>Pick a time for a phone call, with no account needed.</p></a>'),
     # about page facts row (geo.py)
     ('Book a Wealth appointment on PlanEnroll (choose Wealth): ', 'Book a phone call on Luay&rsquo;s booking page, no account needed: '),
 ]
@@ -216,8 +223,13 @@ STRIP_RX = re.compile(r'(<div class="cta-strip">(?:(?!</div>).)*?)<a class="btn-
 
 
 def _or(label):
+    """Text of the second-choice link to the on-page call-back form. It never says Book or Schedule: it does not book a time."""
     label = re.sub(r'\bfree ', '', label).strip()
+    if re.match(r'(?:Book|Schedule)\b', label, re.I): return 'Or ask for a call back'
     return 'Or ' + label[0].lower() + label[1:]
+
+
+CONTACT_BOOK_RX = re.compile(r'<a class="btn-primary sans" href="/contact">Book a time</a>')
 
 
 def _book_a(cls, ev, place, label):
@@ -269,8 +281,10 @@ KEEP_RX = re.compile(r'(?:href|src|action)="[^"]*"|https?://[^\s"\'<>)]+|[Ff]ree
                      r'"free"|&ldquo;[^&]{0,200}&rdquo;|“[^”]{0,200}”')
 FREE_RULES = [(re.compile(a), b) for a, b in [
     (r'Free consultation (&middot;|·) No obligation', r'No fee \1 No obligation'),
-    (r'\b([Oo])ur (help|guidance) is (?:<strong>)?(always )?(?:<strong>)?free(?:</strong>)?(?: to you)?\b',
-     lambda m: ('T' if m.group(1) == 'O' else 't') + 'here is ' + ('never a' if m.group(3) else 'no') + ' fee for our ' + m.group(2)),
+    # the bold stays on the fee words and the tags stay balanced (Dec 9 2026: "<strong>always free</strong>" left a stray </strong>)
+    (r'\b([Oo])ur (help|guidance) is (<strong>)?(always )?(<strong>)?free(</strong>)?(?: to you)?(</strong>)?(?![A-Za-z-])',
+     lambda m: ('T' if m.group(1) == 'O' else 't') + 'here is ' + ('<strong>' if m.group(3) or m.group(5) else '')
+     + ('never a' if m.group(4) else 'no') + ' fee' + ('</strong>' if m.group(6) or m.group(7) else '') + ' for our ' + m.group(2)),
     (r'\b([Oo])ur (help|guidance) is completely free(?: to you)?\b', lambda m: ('T' if m.group(1) == 'O' else 't') + 'here is no fee for our ' + m.group(2)),
     (r"\bNo, it's completely free\b", 'No, there is no fee'),
     (r'\band it stays free\b', 'and that does not change'),
@@ -311,11 +325,59 @@ def no_free(s):
 
 BLOG_FREE = FREE_RULES[:3] + [(re.compile(r"\bIt's free to you\b"), 'There is no fee to you')]
 
+# Dec 9 2026 review: blog posts and the blog index still called our own help "free". Narrow rules, one per phrase, so the
+# posts' own subjects stay as written: tax-free, free-look, free-withdrawal, penalty-free, premium-free Part A, the state
+# counseling programs, employer plans, Medicaid and quoted text are not touched. URLs and <title> tags are left alone.
+_D = r'\s*(?:—|&mdash;)\s*'
+BLOG_FREE2 = [(re.compile(a), b) for a, b in [
+    (r"\(And Why It's Free\)", "(And Why There's No Fee)"),
+    (r'Is help available for free\?', 'Is there a fee for help?'),
+    (r'Yes\. (Independent agents like Honorbrook help at no cost to you)', r'No. \1'),
+    (r'We check your options' + _D + 'ACA or Medicaid' + _D + r'for free\.', 'We check your ACA and Medicaid options at no fee.'),
+    (r"We'll help you pick a plan" + _D + 'free' + _D, "We'll help you pick a plan at no fee: "),
+    (_D + r'(?:for )?free, no pressure, no obligation', ', with no fee, no pressure and no obligation'),
+    (_D + r'(?:for )?free,? (?:and )?(?:with )?(?:no|zero) pressure', ', with no fee and no pressure'),
+    (r', free and with no pressure', ', with no fee and no pressure'),
+    (_D + r'(?:for )?free\.', ', at no fee.'),
+    (r'\bFree, no pressure\.', 'No fee, no pressure.'),
+    (r'\bFree, and no pressure', 'No fee, and no pressure'),
+    (r'\bFree, no-pressure guidance' + _D + r'(?=<a\b)', 'No-fee, no-pressure guidance: '),
+    (r'\bFree, no-pressure', 'No-fee, no-pressure'),
+    (r'Want a free Marketplace comparison', 'Want a Marketplace comparison'),
+    (r'See what a free comparison actually looks like', 'See what a comparison actually looks like'),
+    (r'but a free independent agent adds value', 'but an independent agent adds value'),
+    (r"\bIt's free for the business and every employee", 'There is no fee for the business or any employee'),
+    (r"\bIt's free for both the business and the employee", 'There is no fee for the business or the employee'),
+    (r"\bIt's free(?= either way,|, and we're)", 'There is no fee'),
+    (r"the same way any agent's help is free", "the same way there is no fee for any agent's help"),
+    (r'\bFree annual reviews exist', 'No-fee annual reviews exist'),
+    (r'which is exactly what we do for free\.', 'which is exactly what we do, at no fee.'),
+    (r'question we answer for free, in one phone call', 'question we answer at no fee, in one phone call'),
+]]
+BLOG_BTN_RX = re.compile(r'(<a class="btn-primary sans"[^>]*>)([^<]*\b[Ff]ree\b[^<]*)(</a>)')
+BLOG_KEEP_RX = re.compile(r'<title>.*?</title>|(?:href|src|action|content)="https?://[^"]*"|(?:href|src|action)="[^"]*"', re.S)
+
+
+def _blog_btn(m):
+    """Button text: drop the word ("Get my free quote" -> "Get my quote", "Get a free ANOC review" -> "Get an ANOC review")."""
+    t = re.sub(r'\ba free (?=[AEIOUaeiou])', 'an ', m.group(2))
+    t = re.sub(r'\s+for free\s*$', '', t)
+    t = re.sub(r'\b[Ff]ree ', '', t)
+    return m.group(1) + t + m.group(3)
+
 
 def no_free_blog(s):
-    """Blog posts: only our own fee wording and the bottom band (posts also explain free-look, $0-premium plans and the like)."""
+    """Blog posts: only our own fee wording (posts also explain free-look, $0-premium plans and the like)."""
     for rx, b in BLOG_FREE: s = rx.sub(b, s)
-    return s
+    if 'free' not in s.lower(): return s
+    keep = []
+
+    def k(m):
+        keep.append(m.group(0)); return '\x00%d\x01' % (len(keep) - 1)
+    t = BLOG_KEEP_RX.sub(k, s)
+    for rx, b in BLOG_FREE2: t = rx.sub(b, t)
+    t = BLOG_BTN_RX.sub(_blog_btn, t)
+    return re.sub('\x00(\\d+)\x01', lambda m: keep[int(m.group(1))], t)
 
 
 # promises of a reply within a set time become an aim
@@ -380,6 +442,8 @@ def _js(out):
         s = _one(s, '<a class="btn-primary sans" href="\'+CAL+\'" target="_blank" rel="noopener">Book a call</a>',
                  '<a class="btn-primary sans" href="\'+CAL+\'" target="_blank" rel="noopener" data-hb-ev="book_any_click" data-hb-place="popup">Book a call</a>', 'chat.js popup button')
         s = _one(s, 'or set up a free callback with a licensed agent', 'or set up a callback with a licensed agent', 'chat.js greeting')
+        s = _one(s, '/* ---- /thank-you-life: show the meeting type and the "have this ready" line for the form that was sent ---- */',
+                 '/* ---- /thank-you-life: show the topic and the "have this ready" line for the form that was sent ---- */', 'chat.js thank-you comment')
         return s.replace(OLD, BOOK)
 
     def core(s):
@@ -387,15 +451,9 @@ def _js(out):
                     "  H.BOOK = { life: PE, final: PE, annuity: PE, mortgage: PE, dvh: PE, hospital: PE, cancer: PE };",
                  "  /* life, final expense, annuity, mortgage protection and the add-on health lines book a time on Luay's Google booking page (no account; Dec 4 2026) */\n"
                  "  var BK = '%s';\n  H.BOOK = { life: BK, final: BK, annuity: BK, mortgage: BK, dvh: BK, hospital: BK, cancer: BK };" % BOOK, 'funnel core BOOK')
-        a = s.find('  /* Which meeting type to pick on PlanEnroll'); b = s.find('  /* confirmation links', a)
-        if a < 0 or b < 0: raise SystemExit('booking: funnel core: meeting hint not found')
-        s = s[:a] + ("  /* The topic to write in the booking form's \"Topic and state\" field (Dec 4 2026; booking is on the Google page). */\n"
-                     "  H.MEET = { life: 'life insurance', final: 'life insurance', mortgage: 'life insurance', annuity: 'annuities' };\n"
-                     "  H.meetType = function (ids) { var id = (ids || [])[0]; return H.MEET[id] || 'Medicare or health insurance'; };\n"
-                     "  H.meetHint = function (ids) {\n    var t = H.meetType(ids);\n"
-                     "    return 'Pick a time that works. No account needed. In the form, write your topic (' + t + ') and your state.' +\n"
-                     "      (/Medicare/.test(t) ? ' For Medicare, a short Scope of Appointment form comes before the call.' : '') +\n"
-                     "      ' The first open time is at least 2 days ahead. To talk sooner, call us.';\n  };\n\n") + s[b:]
+        # the booking-form topic hint (H.MEET, H.meetTopics, H.meetType, H.meetHint) is written in funnel_core.js itself since Dec 9 2026
+        if 'H.meetTopics = function' not in s or 'Medicare and annuities are separate calls.' not in s:
+            raise SystemExit('booking: funnel core: topic hint not found')
         return s.replace("(btnLabel || 'Get my free review')", "(btnLabel || 'Get my review')").replace('H.FINE = "Free to you. ', 'H.FINE = "No fee to you. ')
 
     def home(s):
@@ -470,6 +528,9 @@ BAD = re.compile(r'choose <strong>|choose (?:Wealth|Life|Health)\b|sign in or ma
                  r'PlanEnroll page|on PlanEnroll and choose|Scheduling opens', re.I)
 
 
+MEETING_RX = re.compile(r'meeting[ -]type', re.I)   # Dec 9 2026: no page, script or text file may ask for a meeting type
+
+
 def scan(out):
     """Every remaining PlanEnroll mention, as (file, text); booking wording raises."""
     left, bad = [], []
@@ -481,6 +542,7 @@ def scan(out):
         if OLD in s: bad.append((rel, 'old booking URL'))
         for m in re.finditer(r'<a [^>]*href="%s"[^>]*>' % re.escape(GEN), s):
             if LOGIN_MARK not in m.group(0): bad.append((rel, 'bare PlanEnroll booking link'))
+        if MEETING_RX.search(s): bad.append((rel, 'says "meeting type" (the booking form has none)'))
         t = re.sub(r'https?://[^\s"\'<>)]+', 'URL', s)
         for m in re.finditer(r'[^<>\n]{0,140}PlanEnroll[^<>\n]{0,140}', t):
             x = re.sub(r'\s+', ' ', m.group(0)).strip()
@@ -516,6 +578,8 @@ def apply(out):
             return _book_type(tp, 'Shop ACA plans' in body)
         s = BOOK_TYPE_RX.sub(bt, s)
         s = s.replace(' The first open time is at least 24 hours ahead.', ' The first open time is at least 2 days ahead.')
+        # Dec 9 2026: a solid "Book a time" button must open the booking page, not the contact page (about page closing band)
+        s, k = CONTACT_BOOK_RX.subn(lambda m: _book_a('btn-primary sans', 'book_any_click', 'closing', 'Book a time'), s); n['links'] += k
         if not rel.startswith('blog/') and line not in ('annuity',) and rel != 'schedule-an-appointment.html':
             s = _first(s, rel, n)
         s = _sticky(s, line, n)
