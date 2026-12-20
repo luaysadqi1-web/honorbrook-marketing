@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26",
+  "generated": "2026-12-20T06:23:27",
+  "source": "weekly-generator",
+  "items": [
+    {
+      "id": "f435c01879",
+      "platform": "gbp",
+      "pillar": "you-asked",
+      "text": "You asked: what is the difference between Medicare Advantage and a Medicare Supplement? Medicare Advantage is an all-in-one plan from a private company that replaces Original Medicare for your coverage, often with a network. A Medicare Supplement works alongside Original Medicare to help pay costs it leaves, and you add a separate drug plan. We can explain which fits how you use care. Call (571) 354-0146.\n\nWe do not offer every plan available in your area. Any information we provide is limited to those plans we do offer in your area. Please contact Medicare.gov or 1-800-MEDICARE to get information on all of your options.",
+      "note": "",
+      "status": "pending",
+      "post_id": null,
+      "blocks": [],
+      "cta": "CALL",
+      "image": "../social-assets/infographics/advantage-vs-supplement-4ae05d05.png",
+      "image_url": "https://honorbrook-insurance.com/assets/infographics/advantage-vs-supplement-4ae05d05.png",
+      "image_alt": "Honorbrook Insurance graphic. Medicare Advantage vs Medicare Supplement. Advantage: all-in-one plan, often with a network; Supplement: works alongside Original Medicare; With a Supplement, add a separate drug plan; Which fits depends on how you use care."
+    }
+  ]
+}

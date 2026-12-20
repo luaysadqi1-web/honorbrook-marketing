@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-25",
+  "generated": "2026-12-20T06:23:27",
+  "source": "weekly-generator",
+  "items": [
+    {
+      "id": "dc43833334",
+      "platform": "gbp",
+      "pillar": "local-markets",
+      "text": "In Maryland and buying your own health coverage? Enrollment on Maryland Health Connection for 2027 runs through Jan 15, 2027. Plans chosen after Dec 31 generally start Feb 1. Maryland also offers some state help with premiums, including for some young adults, on top of federal tax credits. We are licensed in Maryland and can compare plans with you. Call (571) 354-0146.",
+      "note": "",
+      "status": "pending",
+      "post_id": null,
+      "blocks": [],
+      "cta": "CALL",
+      "image": "../social-assets/infographics/maryland-health-connection-2027-5281b496.png",
+      "image_url": "https://honorbrook-insurance.com/assets/infographics/maryland-health-connection-2027-5281b496.png",
+      "image_alt": "Honorbrook Insurance graphic. Maryland Health Connection: through Jan 15. Open enrollment for 2027 runs through Jan 15; Plans chosen after Dec 31 generally start Feb 1; Some state premium help, including young adults; We are licensed in Maryland."
+    }
+  ]
+}
