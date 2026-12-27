@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-04",
+  "generated": "2026-12-27T06:18:18",
+  "source": "weekly-generator",
+  "items": [
+    {
+      "id": "f2119e11cc",
+      "platform": "gbp",
+      "pillar": "medicare-foundations",
+      "text": "On Medicare with limited income? Extra Help is a federal program that can lower what you pay for Part D drug coverage, and you can apply any time through Social Security. If you qualify, you can generally switch to a different stand-alone drug plan once a month. Your state's Medicare Savings Programs may also help with Part B costs. Call (571) 354-0146 to talk through whether to apply.\n\nWe do not offer every plan available in your area. Any information we provide is limited to those plans we do offer in your area. Please contact Medicare.gov or 1-800-MEDICARE to get information on all of your options.",
+      "note": "",
+      "status": "pending",
+      "post_id": null,
+      "blocks": [],
+      "cta": "CALL",
+      "image": "../social-assets/infographics/medicare-extra-help-6bc8edeb.png",
+      "image_url": "https://honorbrook-insurance.com/assets/infographics/medicare-extra-help-6bc8edeb.png",
+      "image_alt": "Honorbrook Insurance graphic. What Extra Help can do. Can lower Part D drug costs; Apply any time through Social Security; Allows a monthly drug plan change; Medicare Savings Programs may help with Part B."
+    }
+  ]
+}
